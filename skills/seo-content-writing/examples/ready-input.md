@@ -68,3 +68,17 @@ Assets A01 to A05: mud tubes and workings in roof voids and subfloors, no identi
 ## Editorial profile EP-01, revision 1 (summary)
 
 Approved by Mei Tan on 20 Nov 2026 (the [profile example](profile-output.md) shows how it was built). Australian English, metric units, prices with "including GST". "We" is Banksia Pest Services. Plain and calm: say what happens and what it costs. Say "termite activity", and "infestation" only where one was actually found. Avoid: "peace of mind", "don't wait", "the experts", superlatives, and damage-cost scare lines. Headings say what the section answers. CTA wording: "Book an inspection".
+
+## Current page baseline
+
+Synthetic snapshot of the complete existing body for the authorised full rewrite. This is a record of existing copy and links only. Use the approved brief and dossier for draft claims.
+
+# Termite Inspections
+
+Call Banksia Pest Services to arrange a termite inspection.
+
+Booking link: `Book an inspection` points to `/book/`.
+
+## Job photos
+
+Existing gallery in order: A01, A02, A03, A04, A05.

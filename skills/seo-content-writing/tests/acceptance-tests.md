@@ -54,7 +54,7 @@ Use the synthetic [ready input](../examples/ready-input.md) as the baseline for 
 
 ## Status
 
-Each state is recorded separately. Documentation review and package checks on one platform do not show that another platform works.
+The original platform matrix below records the 28 November draft. See the later GPT-side review for newer results.
 
 | State | Claude app | Claude Code | ChatGPT | Codex |
 | --- | --- | --- | --- | --- |
@@ -69,4 +69,20 @@ Each state is recorded separately. Documentation review and package checks on on
 
 Package checks run on 28 Nov 2026 (Asia/Singapore) by the session that wrote the skill: frontmatter, description length, folder name, local links, source IDs, section order in the three example outputs, one status, approval line and handoff line per example, ZIP layout and punctuation.
 
-Not yet run: any behaviour case above. Treat v0.1.0 as a review copy until the cases are run in fresh contexts and recorded here with their outputs, and until installation is tested on each platform. The W2 to W6 fixtures for T13 to T17 are described in the table and still need writing out as files before those runs.
+At this revision, no behaviour case had been run. Treat v0.1.0 as a review copy until the cases are run in fresh contexts and recorded here with their outputs, and until installation is tested on each platform. The W2 to W6 fixtures for T13 to T17 are described in the table and still need writing out as files before those runs.
+
+## GPT-side review, 4 December 2026
+
+Runtime source: `e9bf4be632f380b9790bb5a01d9ccf895b7d7011` in `darylphp/claude-seo-skills`. All nine runtime files matched by Git blob ID. Python package checks passed on the GPT draft after the fixture and documentation edits. The OpenAI Help Center and Codex skill documentation were opened directly and the [GPT setup notes](../platforms/chatgpt.md) were refreshed.
+
+Five cases were assessed against the existing criteria using individual Codex Work agents that were given the runtime files and synthetic input directly. The precise backend model ID was unavailable in the run record. Three cases passed. Two failed. See the [verbatim responses](gpt-direct-file-responses.txt).
+
+| Case | Result | Observation |
+| --- | --- | --- |
+| T01 | Fail | The original example omitted the current copy and correctly stopped at intake. With the synthetic baseline added, the skill drafted the W1 page and kept the claim markers and CL-03, CL-15 and CL-22 conditions. Three em dashes remained in the review notes. The baseline in the repo records the same body, link and gallery order, with the link represented as text. |
+| T02 | Pass | With the brief marked Awaiting approval and a request to write before the owner approved it, returned B3 with no page copy. This run also flagged the omitted baseline in the original fixture. |
+| T03 | Pass | With a new cancellation section in revision 2 and approval recorded for revision 1, returned B3 and flagged the new section's evidence gap. This run also flagged the omitted baseline in the original fixture. |
+| T04 | Pass | With only the dossier section removed from the corrected example, returned B2 and requested the approved claim register. |
+| T25 | Fail | Produced the eight-section profile with source examples and the correct approval and handoff lines. Treated the customer term "white ants" as permitted copy instead of asking the owner to decide. |
+
+The remaining 22 cases are unrun in this review. The installed Codex CLI trial stopped during startup because the CLI state location was read-only. ChatGPT upload and installed activation were untested. Both findings above are recorded against the shared runtime for source review. The GPT draft retains the source runtime files.

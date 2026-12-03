@@ -48,7 +48,7 @@ For voice rules, use profile mode: "Use the SEO Content Writing Skill in profile
 
 ## Status
 
-Unreleased draft. Package checks have passed. No behaviour case has been run, and the skill has not been installed or invoked on any platform. The [acceptance tests](tests/acceptance-tests.md) record each state separately.
+Unreleased draft. Package checks passed. The [GPT-side review record](tests/acceptance-tests.md#gpt-side-review-4-december-2026) covers five direct-file behaviour cases. Installed activation in ChatGPT and Codex still needs testing.
 
 ## Installation
 

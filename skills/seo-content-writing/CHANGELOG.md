@@ -2,6 +2,12 @@
 
 ## v0.1.0
 
+GPT draft review, 4 December 2026:
+
+- Verified the ChatGPT upload instructions and Codex skill locations against OpenAI documentation.
+- Added the missing synthetic existing-page baseline to the ready example. Recorded five direct-file checks and two behaviour failures in the acceptance record.
+
+
 Unreleased first draft, 28 Nov 2026:
 
 - Added the drafting workflow: draft mode for a full page or named sections from an approved brief and dossier, with an exact-revision approval check, a three-question limit and four statuses; six writer routes (W1 to W6) with what each draft must give the reader, the checks before each claim and the failures to avoid; a drafting method covering order, format, terms, gaps, placeholders, notes, deviations, links, assets, revisions and AI assistance; rules for carrying the nine claim statuses into copy with claim markers; and a 9-section draft output with an approval line and a QA handoff line.

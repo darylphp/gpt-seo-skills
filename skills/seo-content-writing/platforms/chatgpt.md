@@ -1,25 +1,19 @@
 # ChatGPT and Codex
 
-For v0.1.0, no ChatGPT upload, installed activation or Codex discovery test has been completed, and no behaviour case has been run. Results from Claude would not show how ChatGPT or Codex behaves.
-
-The same `SKILL.md` and `references/` files are intended for both platforms. The source folder in `claude-seo-skills` is the single editable copy, and the `gpt-seo-skills` package is generated from the same reviewed revision, so each rule is edited in one place.
+The GitHub draft contains the same `SKILL.md` and eight runtime references as the source revision in `claude-seo-skills`. This page covers the OpenAI setup. See the [acceptance tests](../tests/acceptance-tests.md) for what was checked. An installed ChatGPT upload or Codex CLI invocation is still unverified for this package.
 
 ## ChatGPT
 
-OpenAI's help page could not be opened on 28 November 2026, as on 27 November. Its search result text on 28 November described opening **Plugins** in the sidebar, then **Skills**, **Create** and **Upload from your computer**. It listed Personal Skills as generally available for ChatGPT Business, Enterprise, Healthcare and Edu users, subject to workspace settings, said uploaded skills are scanned before they become available, and said OpenAI skills follow the Agent Skills open standard. Follow the live dialog.
+[OpenAI's Skills in ChatGPT help page](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), checked 4 December 2026, documents **Plugins → Skills → Add → Upload from your computer**. It lists eligible Business, Enterprise, Healthcare and Edu workspaces, with availability and upload permissions subject to workspace settings. Open the Skills tab in your workspace to check whether the upload option is available. ChatGPT scans the upload before it becomes available.
 
-**[needs platform verification]** The search result text does not state the accepted archive layout, any frontmatter or description limits, or whether Free, Plus and Pro users can upload skills. A test upload of the same ZIP used for Claude, with `seo-content-writing/` at the archive root, would settle the layout and whether one package works on both platforms.
+For an upload trial, prepare `SKILL.md` and `references/` together under `seo-content-writing/`. An archive with that folder at the root passes this repository's package check. The Help Center does not specify the archive layout for ChatGPT, and this layout still needs a successful upload test. Keep the examples, tests and package documentation outside the trial upload.
 
-Upload only `SKILL.md` and `references/`. The optional `agents/openai.yaml` supplies Codex interface metadata. Keep examples, tests and package documentation out of the runtime upload. A GitHub link or files attached to an ordinary chat do not install a skill. For a direct-file review, supply the runtime folder and ask the model to read `SKILL.md` and each reference it needs, and label the result a direct-file run, not installed activation.
-
-[OpenAI Help Center: Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+For a direct-file review, give the model the runtime folder and ask it to read `SKILL.md` and the references relevant to the task. Record this as a direct-file run. To verify an installed upload, confirm the skill appears and can be selected with `@` in a new chat, then run a synthetic acceptance case and record the actual output.
 
 ## Codex
 
-OpenAI's Codex skills documentation, from its search result text on 28 November 2026, says Codex scans `.agents/skills` in every folder from the current working directory up to the repository root, that `$` mentions a skill in the CLI or IDE, and that `agents/openai.yaml` is optional metadata for appearance and dependencies. Place the runtime folder at `.agents/skills/seo-content-writing/` in a repository, keeping `references/` beside `SKILL.md`, and invoke `$seo-content-writing` with the brief and dossier. The user location `~/.agents/skills/seo-content-writing/` is carried forward from the library's 27 November notes and was not reconfirmed. Invocation of this package has not been tested.
+[OpenAI's skill documentation](https://learn.chatgpt.com/docs/build-skills), checked 4 December 2026, lists `.agents/skills/` for repository scope and `~/.agents/skills/` for user scope. For a repository trial, place the runtime at `.agents/skills/seo-content-writing/`, keeping `references/` beside `SKILL.md`. Add `agents/openai.yaml` if you want the optional interface metadata. In the CLI or IDE, select it from `/skills` or invoke it with `$seo-content-writing`.
 
-[Codex: Agent Skills](https://developers.openai.com/codex/skills)
+## First run
 
-## Use
-
-Suggested request: "Use the SEO Content Writing Skill to draft this page from the approved brief and dossier. Mark each claim, and list anything you couldn't support." Check that the output keeps the 9 sections in order, uses one exact status, and prints the approval, no-clearance and handoff lines in section 1.
+Use the [synthetic ready input](../examples/ready-input.md). Ask the skill to draft the named page from the supplied approved brief and dossier, then check that it preserves claim qualifications and puts the approval, publication and handoff lines in section 1.
