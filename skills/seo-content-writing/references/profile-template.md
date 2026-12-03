@@ -26,7 +26,7 @@ Who reads, what they already know, what worries them, the words they use, and wh
 
 ## 5. Spelling, terms and formatting
 
-Language variant, units, numbers, prices, dates and capitalisation. Controlled terms and terms to avoid. Heading, list and table conventions. CTA wording style.
+Language variant, units, numbers, prices, dates and capitalisation. Controlled terms and terms to avoid. Heading, list and table conventions. CTA wording style. Keep terms found only in customer material in section 3 as reader language. Put any unresolved decision about using them in copy in section 8, with the owner who can decide.
 
 ## 6. Authorship and point of view
 

@@ -6,6 +6,7 @@ GPT draft review, 4 December 2026:
 
 - Verified the ChatGPT upload instructions and Codex skill locations against OpenAI documentation.
 - Added the missing synthetic existing-page baseline to the ready example. Recorded five direct-file checks and two behaviour failures in the acceptance record.
+- Tightened GPT instructions for claim markers, punctuation and reader terminology. Added a Promptfoo replay generator and recorded six follow-up responses in the acceptance record.
 
 
 Unreleased first draft, 28 Nov 2026:

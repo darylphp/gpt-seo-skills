@@ -85,4 +85,14 @@ Five cases were assessed against the existing criteria using individual Codex Wo
 | T04 | Pass | With only the dossier section removed from the corrected example, returned B2 and requested the approved claim register. |
 | T25 | Fail | Produced the eight-section profile with source examples and the correct approval and handoff lines. Treated the customer term "white ants" as permitted copy instead of asking the owner to decide. |
 
-The remaining 22 cases are unrun in this review. The installed Codex CLI trial stopped during startup because the CLI state location was read-only. ChatGPT upload and installed activation were untested. Both findings above are recorded against the shared runtime for source review. The GPT draft retains the source runtime files.
+The other 22 cases had not been run at the time of this review. The installed Codex CLI trial stopped during startup because the CLI state location was read-only. ChatGPT upload and installed activation were untested. Both findings above are recorded against the shared runtime for source review. The GPT draft retains the source runtime files.
+
+### GPT regression follow-up
+
+The GPT draft now checks punctuation across the full response, requires a claim marker directly after each evidence-bearing sentence, and keeps customer-only terminology out of house style until the owner decides. The Claude repository retains the original revision.
+
+On 4 December 2026, separate Codex Work agents generated six new responses from the revised runtime and synthetic fixtures. The [saved responses](gpt-direct-file-recheck.txt) were scored with Promptfoo 0.127.0 using Echo and local assertions. This replay made no model requests. T01, T02, T03, T04, T19 and T25 passed the selected assertions. The three approval and evidence cases deferred writing as expected. Manual review checked the detection, sample and price qualifications in T01, the voice note meaning in T19, and the terminology decision in T25.
+
+The earlier inspection reported three em dashes in T01, but the archived copy of that response has none. The replay therefore used deliberate em-dash controls for T01 and T19. Both failed as expected. The original T25 response also failed the approved-terminology assertion as expected. The three blocked-case controls passed.
+
+The other 21 acceptance cases remain unrun. The Windows Promptfoo environment was outside the available workspace. The managed Codex CLI could not initialise with its read-only state location, so this run provides no installed invocation evidence for Codex or ChatGPT. The draft remains under review.

@@ -14,7 +14,9 @@ Exact URL or proposed URL, page role, market and language variant, approved acti
 
 ## 3. Draft
 
-The H1 and body in Markdown, with each section's brief ID as an HTML comment before it (`<!-- S01 -->`), claim markers after each sentence that rests on evidence, links with their destinations, asset placements and any query placeholders. No title element, meta description, structured data or alt text.
+The H1 and body in Markdown, with each section's brief ID as an HTML comment before it (`<!-- S01 -->`), claim markers immediately after every evidence-bearing sentence, links with their destinations, asset placements and any query placeholders. No title element, meta description, structured data or alt text.
+
+Repeat the marker when two sentences use the same claim. Example: `The report is emailed. [CL-07] It arrives within one business day. [CL-07]` A marker at the end of a paragraph does not cover preceding sentences. In price tables, mark each factual row or cell where the claim appears.
 
 For named sections of an existing page, put the baseline text under each changed section, labelled `Baseline`.
 

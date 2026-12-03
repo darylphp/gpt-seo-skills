@@ -74,6 +74,8 @@ In section 1, print the approval line on its own line: `Draft approval: Awaiting
 - `Brief handoff: Profile ready for B3 once approved` for a ready profile
 - `Brief handoff: None yet` for a blocked profile
 
+Before sending either mode, scan the complete response for U+2014. Apply the punctuation rule to body copy, labels, empty-value lines, tables, notes and handoffs. Use short labels such as `Permitted claims unused: None`. If an exact source quotation contains that character, use an allowed, attributed paraphrase or omit the quotation and flag it for review. Keep the source meaning.
+
 Keep the work states drafted, edited, fact-checked, approved, published and verified separate. A ready draft is a review copy: it has not been edited, fact-checked, checked against Google's spam policies or approved, and its claim markers come out at publishing.
 
 Before returning, check: one page or one profile; one status, one approval line and one handoff line; the brief's route kept; every sentence that rests on evidence carries a usable claim ID; no claim added, strengthened or separated from its conditions; every gap is a numbered placeholder with an owner, or a note; first person only where authorised; no invented person, quote, credential, test, result, location, review or approval; no keyword quota, padding or AI-detector target; release fields left to publishing; Google guidance kept apart from operating method; no ranking, traffic, AI citation or timing promise; no em dashes.

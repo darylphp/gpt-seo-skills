@@ -1,6 +1,6 @@
 # ChatGPT and Codex
 
-The GitHub draft contains the same `SKILL.md` and eight runtime references as the source revision in `claude-seo-skills`. This page covers the OpenAI setup. See the [acceptance tests](../tests/acceptance-tests.md) for what was checked. An installed ChatGPT upload or Codex CLI invocation is still unverified for this package.
+The GPT draft starts from the writing skill in `claude-seo-skills` and includes GPT-specific corrections to claim markers, punctuation and editorial profiles. See the [acceptance tests](../tests/acceptance-tests.md) for the review record. An installed ChatGPT upload or Codex CLI invocation is still unverified for this package.
 
 ## ChatGPT
 
@@ -17,3 +17,16 @@ For a direct-file review, give the model the runtime folder and ask it to read `
 ## First run
 
 Use the [synthetic ready input](../examples/ready-input.md). Ask the skill to draft the named page from the supplied approved brief and dossier, then check that it preserves claim qualifications and puts the approval, publication and handoff lines in section 1.
+
+## Check saved responses with Promptfoo
+
+Save the generated responses as `T01.md`, `T02.md`, `T03.md`, `T04.md`, `T19.md` and `T25.md` in the same folder. Prepare the inputs from the [acceptance cases](../tests/acceptance-tests.md) and use a separate session for each. For T19, add an em dash to the ready input's voice note.
+
+Run this from the skill folder using Promptfoo 0.127.0.
+
+```text
+node tests/build-promptfoo-replay.cjs path/to/responses promptfoo-replay.json
+promptfoo eval -c promptfoo-replay.json --no-cache --no-share
+```
+
+The replay scores selected rules against saved responses without calling a model. Check each result against the full acceptance criteria. Record installed skill invocation only when the target platform actually loads and runs the skill from its installed location.
