@@ -22,7 +22,7 @@ Main limitation: the prices (CL-22) must be rechecked before release.
 
 - `https://banksiapest.example/termite-inspections/`, a commercial service page. Perth's northern suburbs, Western Australia. Australian English.
 - Approved action: Improve, as a substantial rewrite. Sections in scope: S01 to S07, the whole body.
-- Retained from the existing page: the booking link and the job photo gallery (A01 to A05). S04 places two of the photos in the text.
+- Retained from the current page baseline: the `/book/` link and the job photo gallery in its existing order (A01 to A05). S04 also places two of the photos in the text. The baseline's one line of body copy is replaced.
 - Left to `https://banksiapest.example/termite-treatment/`: treatment options and products. S02 links there.
 
 ## 3. Draft
@@ -33,7 +33,7 @@ Main limitation: the prices (CL-22) must be rechecked before release.
 
 We carry out two kinds of termite inspection, also called timber pest inspections, for homes in 14 of Perth's northern suburbs. [CL-01]
 
-- **Annual inspection:** for owners checking a home they already own.
+- **Annual inspection:** for owners checking a home they already own. [CL-24]
 - **Pre-purchase inspection:** for buyers who want a report on a home before they commit to buying it. [CL-24]
 
 We cover Ashby, Banksia Grove, Butler, Clarkson, Hocking, Joondalup, Merriwa, Mindarie, Pearsall, Quinns Rocks, Ridgewood, Sinagra, Tapping and Wanneroo. [CL-01]
@@ -45,30 +45,30 @@ We don't inspect commercial buildings, or strata complexes with more than four u
 
 We check:
 
-- the interior rooms we can get into
-- the roof void
-- the subfloor, where there's access
+- the interior rooms we can get into [CL-02]
+- the roof void [CL-02]
+- the subfloor, where there's access [CL-02]
 - the garden and fences within 50 m of the house [CL-02]
 
-This is a visual inspection. We also use a moisture meter and a thermal camera to find spots worth a closer look. Neither tool can see inside walls, and no inspection method finds all termite activity. [CL-03]
+This is a visual inspection. [CL-03] We also use a moisture meter and a thermal camera to find spots worth a closer look. [CL-03] Neither tool can see inside walls, and no inspection method finds all termite activity. [CL-03]
 
-We don't apply any chemicals during an inspection, and treatment is quoted separately. For treatment options, see our [termite treatment page](https://banksiapest.example/termite-treatment/). [CL-09]
+We don't apply any chemicals during an inspection, and treatment is quoted separately. [CL-09] For treatment options, see our [termite treatment page](https://banksiapest.example/termite-treatment/).
 
 <!-- S03 -->
 ## How long it takes, and when you get the report
 
-For a single-storey home up to 250 m², expect us on site for 60 to 90 minutes. Larger and two-storey homes take longer. [CL-05]
+For a single-storey home up to 250 m², expect us on site for 60 to 90 minutes. [CL-05] Larger and two-storey homes take longer. [CL-05]
 
-From 1 January to 31 October 2026, the median time on site was 74 minutes, across the 398 inspections with a recorded time. Another 14 had no time recorded. [CL-16]
+From 1 January to 31 October 2026, the median time on site was 74 minutes, across the 398 inspections with a recorded time. [CL-16] Another 14 had no time recorded. [CL-16]
 
 We email your written report within one business day. [CL-07]
 
 <!-- S04 -->
 ## What our technicians recorded in 2026
 
-From 1 January to 31 October 2026, we completed 412 inspections. At 157 of them (38%), our technicians recorded live termites or active workings. Old damage on its own isn't counted. [CL-15]
+From 1 January to 31 October 2026, we completed 412 inspections. [CL-15] At 157 of them (38%), our technicians recorded live termites or active workings. [CL-15] Old damage on its own isn't counted. [CL-15]
 
-People often book us because they already suspect termites. So this figure isn't a measure of how many Perth homes have termites, or of the chance that yours does. [CL-15]
+People often book us because they already suspect termites. [CL-15] So this figure isn't a measure of how many Perth homes have termites, or of the chance that yours does. [CL-15]
 
 [Asset A01: mud tubes in a roof void; caption says what the photo shows and that it is from a 2026 inspection]
 
@@ -79,10 +79,10 @@ People often book us because they already suspect termites. So this figure isn't
 
 | Inspection | Price, including GST |
 | --- | --- |
-| Annual inspection | $295 |
-| Pre-purchase inspection | $340 |
+| Annual inspection | $295 [CL-22] |
+| Pre-purchase inspection | $340 [CL-22] |
 
-These prices are for single-storey homes up to 250 m². Larger homes are quoted. [CL-22]
+These prices are for single-storey homes up to 250 m². [CL-22] Larger homes are quoted. [CL-22]
 
 <!-- S06 -->
 ## Who we are

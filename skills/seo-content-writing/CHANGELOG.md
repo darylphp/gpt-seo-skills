@@ -2,6 +2,13 @@
 
 ## v0.1.0
 
+GPT acceptance review, 8 December 2026:
+
+- Ported the specialist-review and editorial-profile fixes from Claude PR #9 and reused its writer-route fixtures.
+- Clarified how to handle a local evidence gap. Added explicit handling for the source rationale when declining location, keyword-density or facet requests.
+- Ran all 27 synthetic cases. The results include targeted reruns and a Promptfoo replay. Installed invocation remains pending.
+
+
 GPT draft review, 4 December 2026:
 
 - Verified the ChatGPT upload instructions and Codex skill locations against OpenAI documentation.

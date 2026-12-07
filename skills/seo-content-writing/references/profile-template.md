@@ -38,4 +38,4 @@ Prohibited claims as supplied, phrases removed in past corrections, habits to cu
 
 ## 8. Gaps and review triggers
 
-Open questions, each with the smallest source that would settle it. When to review the profile, such as a new market, a rebrand, a change in the rules that apply to the brand's claims, or the same correction made more than once.
+Open questions, each with the smallest source that would settle it. Requests the sources can't support, such as an invented history, founder story or personality, each with the real material from the owner that would settle it. When to review the profile, such as a new market, a rebrand, a change in the rules that apply to the brand's claims, or the same correction made more than once.

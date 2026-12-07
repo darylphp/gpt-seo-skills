@@ -74,7 +74,7 @@ Check before writing: the products and attributes named are in the current assor
 
 Never: write filler so that each facet, filter or query variation gets its own copy; repeat the collection name and modifiers for search; describe products the store doesn't carry; promise stock, delivery or prices that change faster than the page.
 
-Category copy helps the reader choose. It is not a block of text placed above or below the product grid for search. **Google guidance:** Google recommends linking from categories to subcategories and products so products can be found by following links [C18]. It warns that faceted navigation can create a very large number of URLs, and describes ways to keep unneeded facet URLs from being crawled [C19]. Which filtered views deserve their own indexable page is a site architecture decision, not a writing one.
+Category copy helps the reader choose. It is not a block of text placed above or below the product grid for search. **Google guidance:** Google recommends linking from categories to subcategories and products so products can be found by following links [C18]. It warns that faceted navigation can create a very large number of URLs, and describes ways to keep unneeded facet URLs from being crawled [C19]. Which filtered views deserve their own indexable page is a site architecture decision, not a writing one. When declining a request to write copy for filters, record that decision in section 6 and cite the relevant faceted-navigation guidance [C19].
 
 ## W5. Ecommerce Product Detail Page Writer
 

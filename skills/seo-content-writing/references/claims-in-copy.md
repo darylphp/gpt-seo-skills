@@ -46,7 +46,7 @@ Name reviewers only for a review they actually did, on a recorded revision, with
 
 ## 6. Regulated and high-consequence claims
 
-For health, safety, legal, financial and other regulated claims, write only what the dossier clears, with its review status. If the review is pending, the claim stays out or becomes a placeholder naming the reviewer. This skill gives no legal, medical, financial or safety clearance, and doesn't decide whether copy meets any law, advertising code or professional rule.
+For health, safety, legal, financial and other regulated claims, write only what the dossier clears, with its review status. Guarantees, and performance or safety claims about a product or treatment, count here too: when one is refused, say that it needs evidence and the qualified review the claim calls for, not only an owner's approval. If the review is pending, the claim stays out or becomes a placeholder naming the reviewer. This skill gives no legal, medical, financial or safety clearance, and doesn't decide whether copy meets any law, advertising code or professional rule.
 
 ## 7. Pressure and new information
 

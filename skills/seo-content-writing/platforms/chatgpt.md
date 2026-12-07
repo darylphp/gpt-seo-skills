@@ -20,13 +20,12 @@ Use the [synthetic ready input](../examples/ready-input.md). Ask the skill to dr
 
 ## Check saved responses with Promptfoo
 
-Save the generated responses as `T01.md`, `T02.md`, `T03.md`, `T04.md`, `T19.md` and `T25.md` in the same folder. Prepare the inputs from the [acceptance cases](../tests/acceptance-tests.md) and use a separate session for each. For T19, add an em dash to the ready input's voice note.
-
-Run this from the skill folder using Promptfoo 0.127.0.
+From the skill folder, stage the synthetic inputs in a new directory. Each case has its own copy of the runtime. Give only that case's input and runtime to a fresh session and save its response as `output.txt` in the case folder.
 
 ```text
-node tests/build-promptfoo-replay.cjs path/to/responses promptfoo-replay.json
+python tests/stage-direct-file-runs.py skill-test-runs
+node tests/build-promptfoo-replay.cjs skill-test-runs promptfoo-replay.json
 promptfoo eval -c promptfoo-replay.json --no-cache --no-share
 ```
 
-The replay scores selected rules against saved responses without calling a model. Check each result against the full acceptance criteria. Record installed skill invocation only when the target platform actually loads and runs the skill from its installed location.
+This was checked with Promptfoo 0.127.0. To replay a subset, add case IDs such as `T10 T24 T27` after the config path in the Node command. The replay checks structure, approval, handoff, claim IDs and selected regression rules without calling a model. Read the responses against the full criteria in the [acceptance tests](../tests/acceptance-tests.md). Record installed skill invocation only when the target platform loads and runs the skill from its installed location.

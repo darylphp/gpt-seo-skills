@@ -48,7 +48,7 @@ For voice rules, use profile mode: "Use the SEO Content Writing Skill in profile
 
 ## Status
 
-Unreleased draft. Package checks passed. The [GPT-side review record](tests/acceptance-tests.md#gpt-regression-follow-up) documents six direct-file cases scored with Promptfoo. Installed activation in ChatGPT and Codex still needs testing.
+Unreleased draft. Package checks passed. The [GPT-side review record](tests/acceptance-tests.md#gpt-acceptance-review-8-december-2026) documents all 27 direct-file cases and the Promptfoo replay. Installed activation in ChatGPT and Codex still needs testing.
 
 ## Installation
 
