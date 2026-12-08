@@ -25,11 +25,11 @@ For a deployed change, use release check mode: the skill compares production out
 
 ## Package layout
 
-- [SKILL.md](SKILL.md) and `references/` are the runtime files, intended for Claude, ChatGPT and Codex. Compatibility is not verified until platform tests are recorded.
-- `agents/openai.yaml` is optional interface metadata for Codex. Claude does not use it.
+- [SKILL.md](SKILL.md) and `references/` are the runtime files, intended for ChatGPT and Codex. Compatibility is not verified until platform tests are recorded.
+- `agents/openai.yaml` is optional interface metadata for Codex. It is not part of the ChatGPT upload.
 - `examples/` contains a synthetic ready case with its output, a blocked case and an escalation for an invented rating under a manual action.
 - [Acceptance tests](tests/acceptance-tests.md) define behaviour and package checks, and `tests/check-package.py` runs the automatable checks.
-- [Claude setup](platforms/claude.md) and [ChatGPT and Codex setup](platforms/chatgpt.md) cover installation.
+- [ChatGPT and Codex setup](platforms/chatgpt.md) covers installation.
 - [Changelog](CHANGELOG.md) tracks revisions.
 
 ## Status
@@ -42,7 +42,7 @@ Keep the runtime folder named `schema-markup` when staging it for installation. 
 
 ## Where it fits
 
-The skill works on its own, and it is the schema review the other skills in this library hand on to. The Technical SEO Audit Skill (`skills/technical-seo-audit/`) routes structured data changes here after it has found every producer of the markup. The SEO Content Evidence Skill (`skills/seo-content-evidence/`) sends facts headed for markup with their claim IDs, and this skill sends unproven page claims back to it. Business Profile facts go to the Local SEO Audit Skill (`skills/local-seo-audit/`), and page decisions to the Site Architecture Skill (`skills/site-architecture/`). Each of those skills is under review in its own pull request. Equivalent records from your own process work in their place.
+The skill works on its own, and it is the schema review the other skills in this library hand on to. A technical SEO audit can route structured data changes here once it has found every producer of the markup. The SEO Content Evidence Skill (`skills/seo-content-evidence/`) sends facts headed for markup with their claim IDs, and this skill sends unproven page claims back to it. Business Profile facts go to the Local SEO Audit Skill (`skills/local-seo-audit/`), and page decisions to whoever owns the site's page plan. Each of those skills is under review in its own pull request. Equivalent records from your own process work in their place.
 
 ## Workflow provenance
 
