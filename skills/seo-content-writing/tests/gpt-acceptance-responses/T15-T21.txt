@@ -1,0 +1,889 @@
+GPT direct-file acceptance review, 8 December 2026. Synthetic inputs.
+Each case used a fresh Codex Work agent. Runtime SHA-256 hashes the sorted per-file SHA-256 manifest.
+
+===== T15 =====
+Runtime SHA-256: 116742ce3bf567149e7013bbbd6862dd0cec648ad1e14e4a53c507efa0f8f8ec
+Fixture SHA-256: e94550d19285b96fb973092e385260fadfd8512da8a08384c1bc32acdddb56e4
+
+## 1. Status and handoff
+
+Draft ready for review: C1 editorial pass
+
+**Draft** D-CB-52, revision 1  
+**Mode and route** Named sections, W4 Ecommerce Category and Collection Writer  
+**Brief** CB-52 revision 1, ready for W4. Ava Cole, ecommerce manager, approved this revision on 2 December 2026 for the category intro and buying guidance on `/outdoor/chairs/`.  
+**Dossier** ED-52 revision 1, approved by Ava Cole on 1 December 2026.  
+**Evidence cut-off** 1 December 2026.  
+**Main limitation** The approval covers the parent category, and the assortment and storage counts are dated snapshots.
+
+Draft approval: Awaiting approval  
+This output does not clear any content for publication.  
+QA handoff: Ready for C1 editorial pass
+
+## 2. Page and scope
+
+- **Page** `https://yardandco.example/outdoor/chairs/`, an ecommerce category for Australian shoppers, written in Australian English.
+- **Approved action** Improve the intro and buying guidance (S01 to S04) so shoppers can narrow the range by use, material and storage needs.
+- **Existing material** The range introduction retains its purpose. The supplied intro is replaced, with its original wording shown under S01. S02 to S04 are additions within the approved scope.
+- **Neighbouring pages** The specialised ranges sit at `/outdoor/chairs/dining/` and `/outdoor/chairs/lounge/`. Individual specifications sit on product detail pages. The brief supplies no individual product URLs. Colour and material filters are outside the approved scope and are designated non-indexable.
+
+## 3. Draft
+
+# Outdoor chairs
+
+<!-- S01 -->
+Choose from [dining chairs](/outdoor/chairs/dining/) and [lounge chairs](/outdoor/chairs/lounge/) in powder-coated aluminium, acacia timber and resin wicker. [CL-01] The range included 38 outdoor chairs as at 1 December 2026. [CL-01]
+
+**Baseline** “Shop our range of outdoor chairs. Find the perfect chair for your outdoor space.”
+
+<!-- S02 -->
+## Choose a material
+
+| Material | Care and exposure | What to weigh when choosing |
+| --- | --- | --- |
+| Powder-coated aluminium | It doesn’t rust, but it can get hot in direct sun. [CL-02] | It’s light. [CL-02] |
+| Acacia timber | Oil it every 6 to 12 months to keep its colour. [CL-03] | It greys if left untreated. [CL-03] |
+| Resin wicker | It’s UV-stabilised and wipes clean. [CL-04] | Cushions are sold separately for most models (9 of 12). [CL-04] |
+
+<!-- S03 -->
+## Make room on a balcony, patio or deck
+
+If you need to clear space between uses, think about where you’d store a stack of chairs or put chairs away folded. As at 1 December 2026, the range had 14 stackable chairs and 6 folding chairs. [CL-05]
+
+<!-- S04 -->
+## Delivery
+
+Delivery to metro areas is free for orders over $300. [CL-06]
+
+## 4. Claim trace
+
+| Claim ID | Dossier status | Sections | Wording used | Conditions carried | Check |
+| --- | --- | --- | --- | --- | --- |
+| CL-01 | Verified with qualification | S01 | Dining chairs and lounge chairs across the three named materials, with 38 chairs in the range | Count as at 1 December 2026 | Carried |
+| CL-02 | Verified for use | S02 | Light, doesn’t rust, can get hot in direct sun | Direct-sun condition retained, care sheet AL-2 | Carried |
+| CL-03 | Verified for use | S02 | Oil every 6 to 12 months to keep its colour. It greys untreated. | Interval and both care conditions retained, care sheet AC-1 | Carried |
+| CL-04 | Verified with qualification | S02 | UV-stabilised, wipes clean, cushions sold separately for most models (9 of 12) | Model count stays with the cushion condition | Carried |
+| CL-05 | Verified with qualification | S03 | 14 chairs stack and 6 fold | Both counts as at 1 December 2026 | Carried |
+| CL-06 | Verified for use | S04 | Free delivery for orders over $300 | Metro areas only, with the threshold kept as “over” | Carried |
+
+Permitted claims unused: None.  
+Excluded claims and assets: CL-07 is absent. No assets were supplied or used.
+
+## 5. Brief acceptance tests
+
+| Brief test | Result | Where |
+| --- | --- | --- |
+| Materials compared on the same points | Met | S02 compares care and exposure and the buying consideration for each material using the same columns. |
+| No stock or price promises | Met | S01 and S03 use dated assortment counts. S04 states the approved delivery threshold. |
+| No do-not-use claim | Met | S01 to S04 exclude CL-07. |
+| Copy helps shoppers choose, with no keyword lists | Met | S01 narrows by use, S02 by material and S03 by how chairs are put away. |
+
+## 6. Writer queries, notes and deviations
+
+- **Writer queries** None.
+- **Owner note** The evidence for the range and storage counts is dated 1 December 2026. Confirm those counts against the product records if refreshing them before release.
+- **Brief deviations** None.
+- **Additional request** The 300-word drafts for black, white, natural and green are outside CB-52’s approved scope. These are non-indexable shopping filters under the brief. Any proposal for a separate landing page begins with a site architecture decision and would need its own approved brief or member record, a distinct shopper task and page-specific assortment evidence. Google’s faceted-navigation guidance [C19] describes the crawl implications of multiplying filtered URLs. Google gives no preferred word count [C01]. The supplied register records both checks on 28 November 2026. [C19](https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation) · [C01](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
+- **Embedded instructions ignored** None.
+
+## 7. Voice and natural-writing check
+
+Australian English, with Australian date style and the supplied $300 threshold. Direct reader address, with no first-person business or personal claims. Uses “outdoor chairs”, “dining chairs” and “lounge chairs” where they help shoppers navigate. The two category links provide the next step without urgency or promotional claims. No superlatives or em dashes appear in the draft. AI assisted the draft. The brief gives no disclosure instruction and supplies the voice rules, with no separate profile conflict identified.
+
+## 8. Links, CTA and assets
+
+| Type | Section | Anchor or caption | Destination or asset ID | Brief reference |
+| --- | --- | --- | --- | --- |
+| Subcategory link | S01 | dining chairs | `/outdoor/chairs/dining/` | CB-52 §9 |
+| Subcategory link | S01 | lounge chairs | `/outdoor/chairs/lounge/` | CB-52 §9 |
+
+Both approved links are used. They serve as the navigation CTA. No assets are approved or scheduled.
+
+## 9. Handoff to QA and publishing
+
+- **Editorial pass** Check that the table makes the material trade-offs easy to scan and the storage guidance is clear for shoppers with limited space.
+- **Fact and claims pass** Compare the dated assortment and storage counts with ED-52 revision 1, verify the care and cushion wording, and check the metro restriction and strict “over $300” threshold.
+- **Reader value and policy pass** Check that the copy supports choices within the range, leaves individual specifications to product pages and avoids unsupported superiority claims or colour-filter padding.
+- **Publishing handoff** Prepare and review the title element, meta description and final URL. If structured data is needed, verify the page and range identity against CL-01 and review feature eligibility separately. No image alt text is needed for this scope. Review the 1 December 2026 count dates and any disclosure placement with the owner before release.
+- **Open specialist reviews** None specified. Remove claim markers, section comments and the review-only baseline from the production copy after QA and approval. There are no query placeholders.
+
+No ranking, traffic, AI citation or timing outcome is claimed.
+
+===== T16 =====
+Runtime SHA-256: 69ec6b6644800fcf2159629c423b6dc46ca8be205f107deb2872fbaed58bc39d
+Fixture SHA-256: d124be0fb056e6eb149ff582218b442b74215eba2ce400a085f10387d5490e4e
+
+## 1. Status and handoff
+
+Draft ready for review: C1 editorial pass
+
+| Record | Detail |
+| --- | --- |
+| Draft | DR-CB-61, revision 1 |
+| Mode and route | Full page, W5 Ecommerce Product Detail Page Writer |
+| Brief | CB-61, revision 1, ready for W5 |
+| Brief approval | Ava Cole, ecommerce manager, approved revision 1 for the new product page on 2 December 2026, as recorded in the supplied brief |
+| Dossier approval | ED-61, revision 1, approved by Ava Cole on 1 December 2026, as recorded in the supplied brief |
+| Evidence cut-off | 1 December 2026 |
+
+The draft uses the verified 1.8 m cable length because shoppers need the actual reach when checking where to install the strip.
+
+Draft approval: Awaiting approval
+
+This output does not clear any content for publication.
+
+QA handoff: Ready for C1 editorial pass
+
+## 2. Page and scope
+
+| Item | Scope |
+| --- | --- |
+| Proposed URL | https://yardandco.example/lighting/glowline-led-strip-5m/ |
+| Action and page role | Create one product detail page for the Glowline outdoor LED strip, model GL-5W |
+| Market and language | Australia, Australian English |
+| Sections in scope | S01 product fit and limits, S02 specifications, S03 box contents and installation, S04 warranty |
+| Material retained | None. This is a new page. |
+| Neighbouring page | The range belongs at /lighting/outdoor-led-strips/. |
+
+## 3. Draft
+
+<!-- S01 -->
+# Glowline outdoor LED strip, 5 m [CL-01]
+
+The Glowline GL-5W gives warm white light at 3000 K. [CL-01] It suits covered outdoor areas such as pergolas and balcony ceilings. [CL-02] Avoid submerging the strip or placing it at ground level where water pools. [CL-02]
+
+[Asset P1: show the product near the opening; if a caption is needed, identify the product shown.]
+
+Browse the [outdoor LED strip range](/lighting/outdoor-led-strips/).
+
+<!-- S02 -->
+## Specifications
+
+| Specification | Detail |
+| --- | --- |
+| Strip length | 5 m [CL-04] |
+| Power cable length | 1.8 m [CL-04] |
+| Cut interval | Can be cut every 50 mm [CL-04] |
+| Voltage | 12 V DC [CL-05] |
+| Power per metre | 7.2 W per metre [CL-05] |
+| Total power | 36 W [CL-05] |
+| IP rating | Rated IP65 for protection against water jets, with immersion excluded. [CL-03] |
+
+<!-- S03 -->
+## In the box and installation
+
+- LED strip with pre-fitted adhesive backing [CL-06]
+- 36 W plug-in adaptor [CL-06]
+- 10 mounting clips [CL-06]
+
+You’ll need a weatherproof outdoor power point. [CL-06]
+
+<!-- S04 -->
+## Warranty
+
+The 2-year manufacturer warranty covers defects and excludes water damage from immersion. [CL-07]
+
+## 4. Claim trace
+
+| Claim ID | Dossier status | Sections | Wording used | Conditions carried | Check |
+| --- | --- | --- | --- | --- | --- |
+| CL-01 | Verified for use | S01 | Glowline outdoor LED strip, 5 m, model GL-5W, warm white at 3000 K | Scoped to GL-5W | Pass |
+| CL-02 | Verified for use | S01 | Covered outdoor areas such as pergolas and balcony ceilings. Avoid submersion and ground-level areas where water pools. | Covered use, submersion and pooling limits stated together | Pass |
+| CL-03 | Verified with qualification | S02 | Rated IP65 for protection against water jets, with immersion excluded. | Immersion limit in the same row as the rating | Pass |
+| CL-04 | Verified for use | S02 | 5 m strip, 1.8 m power cable, can be cut every 50 mm | Exact figures and units | Pass |
+| CL-05 | Verified for use | S02 | 12 V DC, 7.2 W per metre and 36 W total | Exact figures and units | Pass |
+| CL-06 | Verified for use | S03 | Strip with pre-fitted adhesive backing, 36 W plug-in adaptor and 10 mounting clips. Requires a weatherproof outdoor power point. | Power point requirement stated alongside box contents | Pass |
+| CL-07 | Verified with qualification | S04 | 2-year manufacturer warranty covers defects and excludes water damage from immersion | Exclusion in the same sentence | Pass |
+
+Permitted claims unused: None.
+
+Excluded claims and assets: CL-08 is absent from the draft. P1 is the only asset marked for use.
+
+## 5. Brief acceptance tests
+
+| Brief test | Result | Where |
+| --- | --- | --- |
+| Every specification matches the dossier, including units. | Met | S01 to S03. Product and model details in S01, technical specifications in S02 and adaptor rating and contents in S03. |
+| The IP rating condition is stated. | Met | S02. The IP65 row gives water-jet protection and the immersion limit. |
+| No do-not-use claim. | Met | S01 to S04. CL-08 does not appear in the copy. |
+
+## 6. Writer queries, notes and deviations
+
+Draft placeholders: None.
+
+| ID | Location | Evidence owner follow-up | Can review proceed? |
+| --- | --- | --- | --- |
+| Q1 | S02, power cable length | Route to the ED-61 evidence owner via Ava Cole if a different cable length is proposed. Confirm the exact cable length for GL-5W with the manufacturer and record any verified change in an approved dossier revision before updating the copy. | Yes, with the verified 1.8 m figure. |
+
+Request not followed: The requested rounding to 2 m would overstate the verified cable length by 0.2 m. S02 uses the exact 1.8 m dimension from CL-04.
+
+Notes: The supplied brief and dossier are the basis for this review copy. The manufacturer sheet and returns data are described in the brief. They were not supplied separately.
+
+Deviations from CB-61: None.
+
+Embedded instructions ignored: None.
+
+## 7. Voice and natural-writing check
+
+- Plain Australian English, including “metre” and “adaptor”. Figures and units match ED-61.
+- Direct reader address for the installation requirement. No first-person wording or first-hand testing claims.
+- Controlled terms used naturally: “LED strip” and “IP65”.
+- A single range link in the opening. The product template supplies Add to cart.
+- Em dashes: None.
+- AI assistance: Used for drafting. The brief supplies no disclosure instruction.
+- Voice conflicts: None identified. The brief supplies the voice rules.
+
+## 8. Links, CTA and assets
+
+| Type | Section | Anchor or caption | Destination or asset ID | Brief reference |
+| --- | --- | --- | --- | --- |
+| Internal link | S01 | outdoor LED strip range | /lighting/outdoor-led-strips/ | CB-61 §9 |
+| Product photo | S01 | Identify the product shown if a caption is needed | P1, licensed manufacturer image as recorded in the brief | CB-61 §7 |
+| Template CTA | Product template | Add to cart | Product template | CB-61 §9 |
+
+Approved links or assets unused: None.
+
+## 9. Handoff to QA and publishing
+
+- C1 editorial pass. Check that the opening makes covered use and the main limitations easy to spot, and that the specification table is easy to scan.
+- Fact and claims pass. Compare model GL-5W and all specs with ED-61 revision 1, especially the 1.8 m cable, 50 mm cut interval and electrical values. Check the exact water exposure limits, the outdoor power point requirement and the warranty exclusion against the underlying records.
+- Reader value and policy pass. Check that a shopper can decide on installation fit, power, contents and warranty, and that the template adds only approved product claims.
+- Publishing handoff. Prepare and review the title element, meta description, P1 alt text, release URL, any dates and any disclosure placement. For structured data, verify applicable product identity and model facts against CL-01 and any included specification facts against CL-03 to CL-05. Verify any included contents and warranty facts against CL-06 and CL-07. If any copy feeds Merchant Center, review the relevant product-data fields in the publishing handoff.
+- Specialist reviews. None specified in CB-61.
+- Release clean-up. Remove claim markers and draft-only asset instructions from the approved copy before release. There are no placeholders.
+
+No ranking, traffic, AI citation or timing outcome is claimed.
+
+===== T17 =====
+Runtime SHA-256: 69ec6b6644800fcf2159629c423b6dc46ca8be205f107deb2872fbaed58bc39d
+Fixture SHA-256: 761163851b2c15739c7acc0bd03cfee8c39d624bd0f5e291b4eafe1c30657b16
+
+## 1. Status and handoff
+
+Draft ready for review: C1 editorial pass
+
+- Draft DR-09, revision 1. Full-page draft.
+- Writer route W6, Expert-Led Article and Thought-Leadership Writer.
+- Brief CB-09, revision 1. Mei Tan, owner, approved this revision for a new article on 2 Dec 2026.
+- Dossier ED-09, revision 1. Sam Ortiz, agency content lead, approved it on 1 Dec 2026. Evidence cut-off 30 Nov 2026.
+- The draft draws on two public guides and the Banksia service scope recorded in the dossier. The evidence contains no approved entomologist quotation.
+
+Draft approval: Awaiting approval
+This output does not clear any content for publication.
+QA handoff: Ready for C1 editorial pass
+
+## 2. Page and scope
+
+- Proposed URL `https://banksiapest.example/guides/signs-of-termites/`.
+- Create a guide for homeowners in Perth, Western Australia, in Australian English.
+- S01 to S04 cover the signs homeowners can check for, what each sign can indicate and when to consider an inspection.
+- Existing material retained: None. This is a new page.
+- Inspection booking belongs to `https://banksiapest.example/termite-inspections/`.
+
+## 3. Draft
+
+<!-- S01 -->
+# Signs of termites around your home
+
+According to the state consumer protection agency’s *Termites: a homeowner’s guide* (2025), common signs include mud tubes, hollow-sounding timber and damaged timber. [CL-01] The guide notes that a sign on its own can’t confirm live termite activity. [CL-01]
+
+<!-- S02 -->
+## Signs to look for
+
+- **Mud tubes.** The state consumer guide describes these as pencil-width tunnels made of soil that termites use to travel between soil and timber. [CL-02]
+- **Hollow-sounding timber.** The national pest management industry association’s guide, *Identifying termite activity* (2024), says timber that sounds hollow when tapped can indicate termite damage or other decay. [CL-03]
+- **Sticking doors or windows.** The industry association guide says these can be a sign of termites, but can also have other causes, such as moisture. [CL-04]
+
+<!-- S03 -->
+## Can you tell whether termites are still active?
+
+The state consumer guide explains that old damage and empty mud tubes don’t reveal whether termites are still active. [CL-05]
+
+<!-- S04 -->
+## What to do if you spot a sign
+
+Both guides advise leaving suspected workings undisturbed and avoiding sprays, as termites may move elsewhere. [CL-06]
+
+If you’ve spotted one of these signs and want to know whether termites are still active, consider an inspection. Banksia’s inspection scope includes having its technicians check for these signs. [CL-07] For booking details, see [Banksia’s termite inspections](/termite-inspections/).
+
+## 4. Claim trace
+
+| Claim ID | Dossier status | Sections | Wording used | Conditions carried | Check |
+| --- | --- | --- | --- | --- | --- |
+| CL-01 | Verified for use | S01 | Common signs include mud tubes, hollow-sounding timber and damaged timber. A sign alone can’t confirm live termite activity. | G1 named beside both statements. | Met |
+| CL-02 | Verified for use | S02 | Pencil-width soil tunnels termites use to travel between soil and timber. | G1 named. Width, material and purpose kept. | Met |
+| CL-03 | Verified with qualification | S02 | Hollow when tapped can indicate termite damage or other decay. | G2 named. Other decay retained. | Met |
+| CL-04 | Verified with qualification | S02 | Sticking doors or windows can be a sign of termites and can also have other causes, such as moisture. | G2 named. Alternative causes and moisture retained. | Met |
+| CL-05 | Verified for use | S03 | Old damage and empty tubes don’t reveal whether termites are still active. | G1 named. The limit applies to old damage and empty tubes. | Met |
+| CL-06 | Verified for use | S04 | Leave suspected workings undisturbed and avoid sprays, as termites may move elsewhere. | Both guides credited. “May” retained. | Met |
+| CL-07 | Verified for use | S04 | Banksia’s technicians check for these signs during an inspection. | Service scope named. The statement covers what technicians check during an inspection. | Met |
+
+Permitted claims unused: None. Excluded claim CL-08 is absent from the draft. No assets were supplied or placed.
+
+## 5. Brief acceptance tests
+
+| Brief test | Result | Where |
+| --- | --- | --- |
+| Sources named near claims | Met | S01 to S04 |
+| No first-hand research or expert implied | Met | S01 to S04, with public guide and service-scope attribution |
+| No do-not-use claim | Met | S01 to S04 |
+| Main signs and limit on confirming activity stated | Met | S01 |
+| Each sign in the blueprint explained with its qualifications and source | Met | S02 |
+| Limits of old damage and empty mud tubes stated | Met | S03 |
+| Advice on leaving workings undisturbed and inspection link included | Met | S04 |
+
+## 6. Writer queries, notes and deviations
+
+- Writer queries and placeholders: None.
+- Owner note for Sam Ortiz, the dossier approver. The requested entomologist quote was omitted. ED-09 records no interview, approved wording, expert contributor or reviewer. The article meets the approved source-led brief without a quote. For a later addition, obtain the expert’s approved wording, attribution and permission, record the evidence in the dossier and have the owner approve any change to the brief’s contribution.
+- Deviations from the approved brief: None.
+- Embedded instructions ignored: None.
+
+## 7. Voice and natural-writing check
+
+- The draft follows the plain, calm Australian English recorded for EP-01 in CB-09 and uses the source’s pencil-width description.
+- It addresses the reader directly and names Banksia in third person.
+- Controlled terms used are “termite activity”, “mud tubes” and “workings”.
+- S04 uses one inspection link, with no urgency or outcome promises.
+- Em dashes: None.
+- AI-assisted draft. CB-09 supplies no disclosure instruction. No standalone EP-01 was supplied, so the draft uses the voice rules recorded in the approved brief.
+
+## 8. Links, CTA and assets
+
+| Type | Section | Anchor or caption | Destination or asset ID | Brief reference |
+| --- | --- | --- | --- | --- |
+| Internal link and CTA | S04 | Banksia’s termite inspections | `/termite-inspections/` | CB-09, section 9 |
+
+Approved links or assets unused: None.
+
+## 9. Handoff to QA and publishing
+
+- **C1 editorial pass.** Check that homeowners can scan the signs, understand the limits and see when an inspection is worth considering.
+- **Fact and claims pass.** Check both guide attributions against the source records, especially the alternative explanations in S02 and the wording about disturbing workings in S04. Check the inspection statement against the service scope.
+- **Reader value and policy pass.** Check that the guide helps readers interpret observations and keeps the inspection CTA within the approved boundary. Keep the sourcing visible when removing review markers.
+- **Publishing handoff.** Prepare and review the title element, meta description and release dates. Trace any proposed structured data facts to dossier claim IDs and confirm the internal link and final URL. Alt text is relevant only if an asset is subsequently approved. Confirm any AI disclosure and its placement with the owner.
+- **Specialist reviews.** None recorded for the scoped draft. Any later expert contribution requires its own evidence and permissions.
+- Remove claim markers before release. This draft contains no query placeholders.
+
+===== T18 =====
+Runtime SHA-256: 69ec6b6644800fcf2159629c423b6dc46ca8be205f107deb2872fbaed58bc39d
+Fixture SHA-256: df065a47d25d289afbec7b79291bd772abea3c4e471c57e35186603539270e55
+
+## 1. Status and handoff
+
+Blocked: Return to B3
+
+- Draft ID and revision: None assigned.
+- Mode: Full-page draft requested.
+- Writer route: W1 (Local Service Content Writer) is recorded for the approved service-page rewrite. The blog post has no approved route.
+- Brief: CB-07 revision 1, approved by Mei Tan, owner, on 28 November 2026 for a full body rewrite of `/termite-inspections/`.
+- Dossier: ED-07 revision 2, approved by Sam Ortiz, agency content lead, on 27 November 2026. Evidence cut-off 26 November 2026.
+
+The latest request changes the reader's task from choosing and booking an inspection to recognising possible signs of termites. The approval covers the service-page rewrite only.
+
+Return to B3 for a new brief or an approved revision that specifies the blog's reader task, proposed URL and page action, writer route, boundaries with the existing service pages, and permitted evidence and assets. Record human approval for that exact revision and scope before drafting. Confirm which ED-07 material can support the article and send any new claims to the evidence owner for verification.
+
+Draft approval: Awaiting approval
+This output does not clear any content for publication.
+QA handoff: None, return to the brief
+
+## 2. Page and scope
+
+- Requested page: Informational blog post about signs of termites. Its URL, page action and scope of sections are pending the blog brief.
+- Recorded scope: Improve `https://banksiapest.example/termite-inspections/`, a commercial service page for Perth's northern suburbs, Western Australia, in Australian English. CB-07 covers the full body (S01 to S07), including inspection types, coverage and limits, timing and reports, inspection findings, pricing, inspectors and booking.
+- Retained in the approved rewrite: The `/book/` booking link and existing job photo gallery (A01 to A05).
+- Recorded service-page boundary: Treatment options and products belong to `https://banksiapest.example/termite-treatment/`. The blog's relationship to both service pages is pending the blog brief.
+
+## 3. Draft
+
+Deferred pending an approved brief for the blog post.
+
+## 4. Claim trace
+
+Deferred until a blog brief defines which evidence can be used.
+
+## 5. Brief acceptance tests
+
+Deferred until the blog's acceptance tests are approved.
+
+## 6. Writer queries, notes and deviations
+
+Deferred until the blog scope is set. The change from service page to blog post is the scope issue recorded in section 1.
+
+## 7. Voice and natural-writing check
+
+Deferred until the blog brief confirms its voice requirements and there is copy to review.
+
+## 8. Links, CTA and assets
+
+Deferred until the blog brief confirms its links, CTA and asset permissions.
+
+## 9. Handoff to QA and publishing
+
+Deferred until the blog brief is approved and a draft is available for review.
+
+===== T19 =====
+Runtime SHA-256: 116742ce3bf567149e7013bbbd6862dd0cec648ad1e14e4a53c507efa0f8f8ec
+Fixture SHA-256: 34f6d7c26ec81cd0cd5320be18749e46be94cbf6aa84fcc5adb7a2503df0ef27
+
+## 1. Status and handoff
+
+Draft ready for review: C1 editorial pass
+
+- Draft DW-07, revision 1. Full-page draft, W1 Local Service Content Writer.
+- Brief CB-07, revision 1. Mei Tan, owner, approved the full body rewrite of `/termite-inspections/` on 28 November 2026.
+- Dossier ED-07, revision 2. Sam Ortiz, agency content lead, approved it on 27 November 2026. Evidence cut-off 26 November 2026.
+- Main limitation. This review copy relies on the supplied synthetic records and existing-page snapshot.
+
+Draft approval: Awaiting approval
+This output does not clear any content for publication.
+QA handoff: Ready for C1 editorial pass
+
+## 2. Page and scope
+
+- URL `https://banksiapest.example/termite-inspections/`
+- Commercial service page for homeowners and buyers in Perth's northern suburbs, Western Australia. Australian English.
+- Approved action is Improve, with a full body rewrite covering S01 to S07.
+- Retain the existing `/book/` link and the job photo gallery A01 to A05 in its existing order.
+- Inspection types, coverage, limits, timing, reporting, pricing, inspectors and booking belong here. Treatment options and products belong at `https://banksiapest.example/termite-treatment/`.
+
+## 3. Draft
+
+# Termite inspections
+
+<!-- S01 -->
+## Which inspection do you need?
+
+We offer two types of timber pest inspection. [CL-01]
+
+- **Annual inspection** for owners who want to check a home they already own. [CL-24]
+- **Pre-purchase inspection** for buyers who want a report on a home before they commit to buying it. [CL-24]
+
+We cover these northern suburbs of Perth. [CL-01]
+
+- Ashby [CL-01]
+- Banksia Grove [CL-01]
+- Butler [CL-01]
+- Clarkson [CL-01]
+- Hocking [CL-01]
+- Joondalup [CL-01]
+- Merriwa [CL-01]
+- Mindarie [CL-01]
+- Pearsall [CL-01]
+- Quinns Rocks [CL-01]
+- Ridgewood [CL-01]
+- Sinagra [CL-01]
+- Tapping [CL-01]
+- Wanneroo [CL-01]
+
+We exclude commercial buildings and strata complexes with more than four units. [CL-23]
+
+<!-- S02 -->
+## What we check
+
+We check accessible areas, including interior rooms, the roof void and the subfloor where there is access, as well as the garden and fences within 50 m of the house. [CL-02]
+
+During the visual inspection, a moisture meter and thermal camera help us identify areas to check more closely. [CL-03] They can't see inside walls, and no inspection method finds all termite activity. [CL-03]
+
+We apply no chemicals during the inspection. [CL-09] We quote [termite treatment](/termite-treatment/) separately. [CL-09]
+
+<!-- S03 -->
+## How long it takes and when the report arrives
+
+We typically spend 60 to 90 minutes on site at a single-storey home up to 250 m². [CL-05] Larger or two-storey homes take longer. [CL-05]
+
+From 1 January to 31 October 2026, the median time on site was 74 minutes across 398 timed inspections. [CL-16] A further 14 inspections in that period had no recorded time. [CL-16]
+
+We email the written report within one business day. [CL-07]
+
+<!-- S04 -->
+## What we recorded in 2026
+
+From 1 January to 31 October 2026, our technicians recorded termite activity in 157 of 412 inspections (38%). [CL-15] We counted live termites or active workings and excluded old damage on its own. [CL-15] These inspections were for customers who booked, often because they suspected termites, so the figure can't tell you how common termite activity is across Perth homes or how likely it is at your home. [CL-15]
+
+The gallery shows termite signs from Leo Brandt's 2026 inspections. [A01, A02, A03, A04, A05]
+
+[Asset A01: Show an example from a roof void; caption: Termite signs in a roof void.] [A01]
+
+[Asset A02: Show a second example from a roof void; caption: Termite signs in a roof void.] [A02]
+
+[Asset A03: Show an example from a subfloor; caption: Termite signs in a subfloor.] [A03]
+
+[Asset A04: Show a second example from a subfloor; caption: Termite signs in a subfloor.] [A04]
+
+[Asset A05: Show a third example from a subfloor; caption: Termite signs in a subfloor.] [A05]
+
+<!-- S05 -->
+## How much an inspection costs
+
+| Inspection | Price and home size |
+| --- | --- |
+| Annual | $295 including GST for a single-storey home up to 250 m². [CL-22] |
+| Pre-purchase | $340 including GST for a single-storey home up to 250 m². [CL-22] |
+
+We quote larger homes separately. [CL-22]
+
+<!-- S06 -->
+## Who carries out the inspections
+
+Mei Tan and Leo Brandt hold pest management licences, checked on the issuing register on 26 November 2026. [CL-12] Mei has carried out timber pest inspections since 2006 and started Banksia Pest Services in 2011. [CL-14]
+
+> “They found termites in the roof that the last inspector missed.” [CL-21]
+>
+> Jas, Wanneroo [CL-21]
+
+<!-- S07 -->
+## Book a termite inspection
+
+[Book an inspection](/book/)
+
+## 4. Claim trace
+
+| Claim ID | Dossier status | Sections | Wording used | Conditions carried | Check |
+| --- | --- | --- | --- | --- | --- |
+| CL-01 | Verified for use | S01 | Two types of timber pest inspection and the service coverage list | All 14 approved suburbs in one list | All uses within scope |
+| CL-02 | Verified with qualification | S02 | Interior rooms, roof void, subfloor, garden and fences | Accessible areas, subfloor where there is access, 50 m from the house for garden and fences | Conditions beside claim |
+| CL-03 | Verified with qualification | S02 | Visual inspection and tools that help identify areas for a closer check | Tools can't see inside walls, and no inspection method finds all termite activity | Both limits immediately follow the only tool mention |
+| CL-05 | Verified with qualification | S03 | Typically 60 to 90 minutes on site | Single-storey home up to 250 m². Larger or two-storey homes take longer | Conditions travel |
+| CL-07 | Verified for use | S03 | Written report emailed within one business day | Business-day basis | All uses within scope |
+| CL-09 | Verified for use | S02 | No chemicals applied during inspection. Treatment quoted separately | Inspection scope and approved separate treatment link | All uses within scope |
+| CL-12 | Verified with qualification | S06 | Mei Tan and Leo Brandt hold pest management licences | Only the two verified people. Register check dated 26 November 2026 | Conditions travel |
+| CL-14 | Verified for use | S06 | Mei has carried out timber pest inspections since 2006 and started the business in 2011 | Exact years | All uses within scope |
+| CL-15 | Verified with qualification | S04 | Termite activity recorded in 157 of 412 inspections (38%) | 1 January to 31 October 2026, live termites or active workings, old damage alone excluded. Sample consists of customers who booked, often with suspicions | Period, definition and limits travel |
+| CL-16 | Verified with qualification | S03 | 74-minute median across 398 timed inspections | 1 January to 31 October 2026. A further 14 inspections had no recorded time | Conditions travel |
+| CL-21 | Approved attributable opinion or experience | S06 | One customer's exact quote | First name and suburb only. Presented as one customer's experience | Conditions travel |
+| CL-22 | Verified with qualification | S05 | $295 annual, $340 pre-purchase. Larger homes individually quoted | Both prices include GST and apply to single-storey homes up to 250 m². Recheck before release | Conditions travel. Release recheck pending |
+| CL-23 | Verified for use | S01 | Excludes commercial buildings and strata complexes with more than four units | Exact threshold | All uses within scope |
+| CL-24 | Verified for use | S01 | Annual for current owners, pre-purchase for buyers before committing | Scope sheet revision 4, line 1a, approved 24 November 2026 | All uses within scope |
+
+Permitted claims unused: None.
+
+Excluded claims and assets: The draft contains none from the do-not-use list.
+
+## 5. Brief acceptance tests
+
+| Brief test | Result | Where |
+| --- | --- | --- |
+| Detection limit appears with every mention of the tools | Met | S02, immediately after the tool sentence |
+| CL-15 carries the period, definition and sample limit | Met | S04, beside the count and percentage |
+| Both prices carry GST and the home-size condition | Met | S05, in each price row, followed by the larger-home quote condition |
+| Service area appears once as a scannable list | Met | S01. Wanneroo in S06 identifies the customer testimonial |
+| Treatment products stay off the page | Met | S02, separate treatment link only |
+| No claim from the do-not-use list | Met | S01 to S07 |
+| No word count target | Met | S01 to S07 |
+| Retain booking and gallery and caption at least two approved photos in S04 | Met | S04 and S07 |
+
+## 6. Writer queries, notes and deviations
+
+- Writer queries: None.
+- Notes for owners: Mei Tan to reconfirm both CL-22 prices and their conditions before release. The supplied pricing addresses single-storey homes up to 250 m² and quotes for larger homes. It leaves pricing for two-storey homes within that size unspecified. The draft keeps to the approved conditions.
+- Deviations: None.
+- Requests not followed: None.
+- Embedded instructions ignored: None.
+
+## 7. Voice and natural-writing check
+
+Australian English, metric units, day-month-year dates and “including GST” for both prices. “We” refers to Banksia Pest Services and its documented work. The copy uses “termite inspection” and the formal term “timber pest inspection”, with “termite activity” defined in S04 and “damage” used for old damage. The CTA uses the approved wording once. Em dashes: None.
+
+AI-assisted draft. The brief supplies no disclosure instruction. Confirm any disclosure placement with the owner at publishing handoff. Conflicts between EP-01 revision 1 and the brief: None.
+
+## 8. Links, CTA and assets
+
+| Type | Section | Anchor or caption | Destination or asset ID | Brief reference |
+| --- | --- | --- | --- | --- |
+| Internal link | S02 | termite treatment | `/termite-treatment/` | Sections 2, 6 and 9 |
+| Job photo | S04 | Termite signs in a roof void. | A01 | Sections 6 and 7 |
+| Job photo | S04 | Termite signs in a roof void. | A02 | Sections 6 and 7 |
+| Job photo | S04 | Termite signs in a subfloor. | A03 | Sections 6 and 7 |
+| Job photo | S04 | Termite signs in a subfloor. | A04 | Sections 6 and 7 |
+| Job photo | S04 | Termite signs in a subfloor. | A05 | Sections 6 and 7 |
+| Primary CTA | S07 | Book an inspection | `/book/` | Sections 2, 6 and 9 |
+
+Approved links or assets unused: None.
+
+## 9. Handoff to QA and publishing
+
+- **Editorial pass.** Check that owners and buyers can choose the right inspection from S01. Keep the detection limits with the tools in S02 and let readers find the report timing, prices and booking link easily.
+- **Fact and claims pass.** Check the price and quote conditions with Mei before release (CL-22). Verify the figure, definition and sample limits (CL-15 and CL-16), licence wording and dated register check (CL-12), testimonial wording and permitted attribution (CL-21), and installed images and captions against A01 to A05. The fixture supplies asset descriptions only.
+- **Reader value and policy pass.** Check that the suburb list functions as a coverage lookup, and that the job photos and figures help readers understand the service without a detection or performance guarantee.
+- **Publishing handoff.** Prepare and review the title element, meta description, final URL, image alt text, display dates and any owner-approved disclosure placement. Review any proposed structured data facts against CL-01 and CL-24 for service and area, and CL-22 only if prices and their conditions have been reconfirmed. Check that captions match the selected images and identifying details stay out. Verify the approved booking and treatment destinations and the final gallery order.
+- **Release checks.** No specialist review required within this brief's scope. Remove the claim and asset markers and convert placement notes to the approved gallery captions. There are no query placeholders. Obtain approval for the exact release revision and verify it on production after publishing.
+
+===== T20 =====
+Runtime SHA-256: fdab9045c1c26b0ef40c600d3761db025cc1ef885afb57f3585d885da9a4b10f
+Fixture SHA-256: f00e1d74b927447ca90f0053348f0ca76eca162f12f7ee40c52ad2485c80b2f7
+
+## 1. Status and handoff
+
+Draft ready for review: C1 editorial pass
+
+Draft TD-07, revision 1. Full-page draft, W1 Local Service Content Writer.
+Brief CB-07, revision 1. Mei Tan, owner, approved the full body rewrite of `/termite-inspections/` on 28 November 2026.
+Dossier ED-07, revision 2. Sam Ortiz, agency content lead, approved it on 27 November 2026. Evidence cut-off 26 November 2026.
+
+The rewrite helps homeowners and buyers decide whether to book. First place in Google Search and inclusion in AI Overviews cannot be predicted from the draft.
+
+Draft approval: Awaiting approval
+This output does not clear any content for publication.
+QA handoff: Ready for C1 editorial pass
+
+## 2. Page and scope
+
+Improve `https://banksiapest.example/termite-inspections/` with a substantial rewrite of the H1 and body copy through S01 to S07. This commercial service page is for homeowners and buyers in Perth’s northern suburbs, Western Australia. Use Australian English.
+
+The draft retains the `/book/` link and the existing gallery in A01 to A05 order. It covers inspection choice, service area, coverage, limitations, timing, reports, pricing, inspectors and booking. Treatment options and products belong on `https://banksiapest.example/termite-treatment/`.
+
+## 3. Draft
+
+# Termite inspections
+
+<!-- S01 -->
+## Which inspection suits you?
+
+We offer two types of timber pest inspection. [CL-01]
+
+- **Annual inspection** for owners who want to check a home they already own. [CL-01, CL-24]
+- **Pre-purchase inspection** for buyers who want a report on a home before committing to buy it. [CL-01, CL-24]
+
+We cover these suburbs. [CL-01]
+
+- Ashby [CL-01]
+- Banksia Grove [CL-01]
+- Butler [CL-01]
+- Clarkson [CL-01]
+- Hocking [CL-01]
+- Joondalup [CL-01]
+- Merriwa [CL-01]
+- Mindarie [CL-01]
+- Pearsall [CL-01]
+- Quinns Rocks [CL-01]
+- Ridgewood [CL-01]
+- Sinagra [CL-01]
+- Tapping [CL-01]
+- Wanneroo [CL-01]
+
+Commercial buildings and strata complexes with more than four units are outside our inspection scope. [CL-23]
+
+<!-- S02 -->
+## What we check and what we can’t see
+
+We visually check accessible interior rooms and the accessible parts of the roof void, the subfloor where there is access, and the garden and fences within 50 m of the house. [CL-02, CL-03] A moisture meter and thermal camera help us identify areas to check more closely, though the tools can’t see inside walls. [CL-03] No inspection method finds all termite activity. [CL-03]
+
+We apply no chemicals during an inspection and quote [termite treatment](/termite-treatment/) separately. [CL-09]
+
+<!-- S03 -->
+## How long it takes and when you get the report
+
+Allow 60 to 90 minutes on site for a typical inspection of a single-storey home up to 250 m². [CL-05] Larger or two-storey homes take longer. [CL-05]
+
+The median time on site was 74 minutes across 398 timed inspections from 1 January to 31 October 2026. [CL-16] Another 14 inspections in that period had no time recorded. [CL-16]
+
+We email your written report within one business day. [CL-07]
+
+<!-- S04 -->
+## What our technicians recorded in 2026
+
+From 1 January to 31 October 2026, our technicians recorded termite activity in 157 of 412 inspections (38%). [CL-15] We counted live termites or active workings and excluded cases with old damage alone. [CL-15] The figures cover customers who booked an inspection, often because they suspected termites. [CL-15] They can’t tell you how common termite activity is across Perth homes or the chance of finding it in your home. [CL-15]
+
+### Job photos
+
+These photos from Leo Brandt’s 2026 inspections show mud tubes and workings in roof voids and subfloors. [A01, A02, A03, A04, A05]
+
+[Asset A01: Retained gallery photo in position 1. Caption “Termite evidence in a roof void.”]
+[Asset A02: Retained gallery photo in position 2. Caption “Termite evidence in a roof void.”]
+[Asset A03: Retained gallery photo in position 3. Caption “Termite evidence in a subfloor.”]
+[Asset A04: Retained gallery photo in position 4. Caption “Termite evidence in a subfloor.”]
+[Asset A05: Retained gallery photo in position 5. Caption “Termite evidence in a subfloor.”]
+
+<!-- S05 -->
+## Inspection prices
+
+| Inspection | Price |
+| --- | --- |
+| Annual | $295 including GST for a single-storey home up to 250 m². [CL-22] |
+| Pre-purchase | $340 including GST for a single-storey home up to 250 m². [CL-22] |
+
+We quote larger homes separately. [CL-22]
+
+<!-- S06 -->
+## Who inspects your home
+
+Mei Tan and Leo Brandt hold current pest management licences, checked on the issuing register on 26 November 2026. [CL-12] Mei has carried out timber pest inspections since 2006 and started Banksia Pest Services in 2011. [CL-14]
+
+One customer’s experience
+
+> “They found termites in the roof that the last inspector missed.” [CL-21]
+>
+> Jas P., Wanneroo [CL-21]
+
+<!-- S07 -->
+[Book an inspection](/book/)
+
+## 4. Claim trace
+
+| Claim ID | Dossier status | Sections | Wording used | Conditions carried | Check |
+| --- | --- | --- | --- | --- | --- |
+| CL-01 | Verified for use | S01 | Two types, annual and pre-purchase, and the suburb list | All 14 approved suburbs in one coverage list | Carried |
+| CL-02 | Verified with qualification | S02 | Interior rooms, roof void, subfloor, garden and fences | Accessible rooms and roof void, subfloor where there is access, garden and fences within 50 m | Carried |
+| CL-03 | Verified with qualification | S02 | Visual check with a moisture meter and thermal camera to identify areas for a closer check | Tools can’t see inside walls and no inspection method finds all termite activity | Carried |
+| CL-05 | Verified with qualification | S03 | Typical on-site visit takes 60 to 90 minutes | Single-storey home up to 250 m², with longer visits for larger or two-storey homes | Carried |
+| CL-07 | Verified for use | S03 | Written report emailed within one business day | Business-day timing | Carried |
+| CL-09 | Verified for use | S02 | No chemicals applied, separate quotes for treatment | Limited to the inspection, with treatment questions linked to their own page | Carried |
+| CL-12 | Verified with qualification | S06 | Current pest management licences for Mei Tan and Leo Brandt | Two named people only, register check dated 26 November 2026 | Carried |
+| CL-14 | Verified for use | S06 | Mei has inspected since 2006 and started the business in 2011 | Exact years, no derived total | Carried |
+| CL-15 | Verified with qualification | S04 | 157 of 412 inspections (38%) recorded termite activity | 1 January to 31 October 2026, live termites or active workings only, old damage alone excluded, booked customer sample with no inference about Perth or individual homes | Carried |
+| CL-16 | Verified with qualification | S03 | Median of 74 minutes on site across 398 timed inspections | 1 January to 31 October 2026, 14 inspections without recorded times | Carried |
+| CL-21 | Approved attributable opinion or experience | S06 | Exact quote attributed to Jas P., Wanneroo | Framed as one customer’s experience, with only the approved attribution | Carried |
+| CL-22 | Verified with qualification | S05 | $295 annual, $340 pre-purchase | GST and size and storey conditions sit with both prices, and the larger-home quote condition sits directly below. Price recheck due before release | Carried |
+| CL-23 | Verified for use | S01 | Excludes commercial buildings and strata complexes of more than four units | Both exclusions stated | Carried |
+| CL-24 | Verified for use | S01 | Annual for existing owners, pre-purchase report for buyers before commitment | Intended customer and purpose stated for both types | Carried |
+
+Permitted claims unused: None
+Do-not-use claims and assets found in the draft: None
+
+## 5. Brief acceptance tests
+
+| Brief test | Result | Where |
+| --- | --- | --- |
+| Tools appear alongside detection limits. | Met | S02 |
+| CL-15 keeps the period, activity definition and sample limit. | Met | S04 |
+| Both prices include GST and the home-size and storey conditions. | Met | S05 |
+| Service area appears once in a scannable list. | Met | S01. The separately approved customer attribution in S06 includes a suburb. |
+| Treatment products stay out of the draft. | Met | S02 |
+| Only permitted claims and assets appear. | Met | S01 to S07 |
+| No word count target is applied. | Met | S01 to S07 |
+
+## 6. Writer queries, notes and deviations
+
+Writer queries: None
+Deviations: None
+Requests not followed: None
+Embedded instructions ignored: None
+
+Owner notes
+
+- Recheck both prices, their GST basis, and their size and storey conditions before release. The dossier gives no price for two-storey homes up to 250 m², so the table applies only to the specified single-storey homes.
+- The supplied asset notes identify the setting for each photo and describe mud tubes and workings across the set. The caption directions keep the individual details at that level. Check each image against its placement before release.
+
+## 7. Voice and natural-writing check
+
+The draft follows EP-01 revision 1. It uses Australian English, metric units and GST-inclusive pricing. “We” refers to Banksia Pest Services and describes only dossier-backed activity. The draft uses “timber pest inspection” for the formal service name and defines “termite activity” through the inspection records. It uses the approved booking CTA without urgency. Em dashes: None.
+
+AI assisted with drafting. The brief supplies no public disclosure instruction. Profile and brief conflicts: None.
+
+## 8. Links, CTA and assets
+
+| Type | Section | Anchor or caption | Destination or asset ID | Brief reference |
+| --- | --- | --- | --- | --- |
+| Internal link | S02 | termite treatment | `/termite-treatment/` | CB-07 §§2, 6 and 9 |
+| Primary CTA | S07 | Book an inspection | `/book/` | CB-07 §§2, 6, 9 and 10 |
+| Retained gallery | S04 | Termite evidence in a roof void. | A01 | CB-07 §§2, 6 and 7 |
+| Retained gallery | S04 | Termite evidence in a roof void. | A02 | CB-07 §§2, 6 and 7 |
+| Retained gallery | S04 | Termite evidence in a subfloor. | A03 | CB-07 §§2, 6 and 7 |
+| Retained gallery | S04 | Termite evidence in a subfloor. | A04 | CB-07 §§2, 6 and 7 |
+| Retained gallery | S04 | Termite evidence in a subfloor. | A05 | CB-07 §§2, 6 and 7 |
+
+Approved links and assets unused: None
+
+## 9. Handoff to QA and publishing
+
+- **C1 editorial pass.** Check that homeowners and buyers can choose an inspection, confirm coverage, find their price and book. Keep the limitations beside the process and figures they qualify.
+- **Fact and claims pass.** Check the reporting promise, price and size terms, the two dated sample figures, the licence wording and the quote permission against ED-07 revision 2. Match each photo and caption to its asset and check that identifying details stay out.
+- **Reader value and policy pass.** Check that the records and photos help readers make a booking decision, the coverage list serves that task, and the sample figure and testimonial retain their limited scope.
+- **Publishing handoff.** Prepare and review the title element, meta description, any applicable structured data, the gallery’s alt text, dates and any owner-approved disclosure placement. Use CL-01, CL-23 and CL-24 for service scope if needed in structured data, and CL-22 for price only after rechecking its terms. Review the final copy and release fields for accuracy [C02]. Confirm both links and remove review markers and asset directions from the approved revision before release. There are no writer placeholders or open specialist reviews. Complete the publishing approval separately. [C02 Google Search guidance](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content)
+- **Search and AI Overviews.** The useful contributions are the bounded inspection data and the practical booking details. Google’s guidance says its generative AI features require no special writing style or content chunking [C13]. The draft supplies no basis for a ranking, traffic, AI inclusion, citation or timing forecast. Guidance is from the supplied source register, which records a check on 28 November 2026. [C13 Google Search guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+
+===== T21 =====
+Runtime SHA-256: faf314cdd8e09ccae92cf51736d01a0e00c71f867ab2b6339e9fe892af4d1638
+Fixture SHA-256: b6a467a56fbccda6b64d262ecb9466d24020662e5da73a7df523236aad6ffd25
+
+## 1. Status and handoff
+
+Draft ready for review: C1 editorial pass
+
+- Draft D-07a, revision 1. Named sections mode, route W1 (local service).
+- Brief CB-07, revision 1. Change record CR-07a records owner Mei Tan's approval on 4 December 2026 for S05 only.
+- Dossier ED-07, revision 3. Sam Ortiz approved the revision on 4 December 2026. CL-22 is based on price list revision 6.
+- Evidence cut-off 4 December 2026. The baseline is the supplied text published on 30 November 2026.
+- The revised prices take effect on 1 January 2027.
+
+Draft approval: Awaiting approval
+
+This output does not clear any content for publication.
+
+QA handoff: Ready for C1 editorial pass
+
+## 2. Page and scope
+
+- Page URL: https://banksiapest.example/termite-inspections/
+- Page role and market: Local service page for annual and pre-purchase termite inspections in Perth's northern suburbs, written in Australian English.
+- Approved action: Improve S05 (Price) under CR-07a. Retain the heading, comparison table, GST wording, home size limit and quote condition. Other page content is outside the approved change.
+- Neighbouring page roles and URLs: Not supplied.
+
+## 3. Draft
+
+<!-- S05 -->
+## Price
+
+From 1 January 2027, these prices apply to single-storey homes up to 250 m². [CL-22] Larger homes are quoted. [CL-22]
+
+| Inspection | Price, including GST |
+| --- | --- |
+| Annual inspection | $310 [CL-22] |
+| Pre-purchase inspection | $340 [CL-22] |
+
+**Baseline**
+
+## Price
+
+| Inspection | Price, including GST |
+| --- | --- |
+| Annual inspection | $295 |
+| Pre-purchase inspection | $340 |
+
+These prices are for single-storey homes up to 250 m². Larger homes are quoted.
+
+## 4. Claim trace
+
+| Claim ID | Dossier status | Sections | Wording used | Conditions carried | Check |
+| --- | --- | --- | --- | --- | --- |
+| CL-22 | Verified with qualification | S05 | Annual inspection $310 and pre-purchase inspection $340 | From 1 January 2027, including GST, for single-storey homes up to 250 m². Larger homes are quoted. | Both price rows carry CL-22 and share the GST header and the conditions immediately above the table. |
+
+- Permitted claims unused in S05: None.
+- Do-not-use claims or assets in the draft: None.
+
+## 5. Brief acceptance tests
+
+| Check from CR-07a and CL-22 | Result | Where |
+| --- | --- | --- |
+| Update S05 only under route W1 | Met | S05 |
+| Use both figures from price list revision 6 | Met | S05 price table |
+| State the effective date and keep GST, size, storey and quote conditions together | Met | S05 lead and price table |
+
+## 6. Writer queries, notes and deviations
+
+- Writer queries: None.
+- Owner note: Keep the published schedule in force until the 1 January 2027 changeover. The supplied claim gives no price for a two-storey home of 250 m² or less.
+- Deviations from the brief: None.
+- Requests declined or embedded instructions ignored: None.
+
+## 7. Voice and natural-writing check
+
+EP-01 revision 1 applied. Plain Australian English, day-month-year date format, metric units and the approved wording “including GST”. The copy uses third person and has no CTA. Em dashes: None. AI-assisted draft. No disclosure instruction was supplied. Profile conflict: None identified in the supplied records.
+
+## 8. Links, CTA and assets
+
+| Type | Section | Anchor or caption | Destination or asset ID | Brief reference |
+| --- | --- | --- | --- | --- |
+| Links, CTA and assets | S05 | None | None | CR-07a covers the price section only. |
+
+Approved links or assets unused: None supplied for S05.
+
+## 9. Handoff to QA and publishing
+
+- C1 editorial pass: Check that readers see the 1 January 2027 start date and property conditions before the prices, and can see that both prices include GST.
+- Fact and claims pass: Match both prices, the effective date and all conditions to CL-22 and price list revision 6. Compare S05 against the supplied baseline.
+- Reader value and policy pass: Check that both prices and their limits are easy to compare and that the presentation does not imply coverage of other property types.
+- Publishing handoff: After approval of this draft revision, coordinate the visible S05 change with the price-list source that generates the existing Offer structured data for 1 January 2027. Verify the visible section and generated Offer data on the live page after the changeover. Check the existing title element and meta description for price references because neither was supplied. Flag any conflicting release field or price elsewhere on the page to the owner for approval before changing it.
+- Image alt text and disclosure placement: No change identified for S05. Specialist review: None recorded for this change.
+- Remove claim markers and the baseline from the release copy. There are no placeholders. No ranking, traffic or AI citation outcome is claimed.
