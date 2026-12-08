@@ -2,6 +2,10 @@
 
 ## v0.1.0
 
+Repository change, 8 Dec 2026:
+
+- Removed the Claude setup notes. This repository is now the only maintained copy of the skill.
+
 Unreleased first draft, 27 Nov 2026:
 
 - Added the evidence and claims dossier workflow: two modes (full dossier, and targeted check for improvements and corrections), a page decision record with a three-question limit, six evidence labels, the evidence each claim type needs and what each source can show, a claim record with nine statuses that match the SEO Content Brief Skill, figure, quote and comparison checks, routes for unusable claims, proof requests, people, experience, AI assistance, regulated-claim review and asset permissions, and a 10-section dossier with five statuses, an approval line and a brief handoff line.

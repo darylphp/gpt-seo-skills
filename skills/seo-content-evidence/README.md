@@ -26,11 +26,11 @@ For a correction, such as a price change, use targeted check mode: the skill che
 
 ## Package layout
 
-- [SKILL.md](SKILL.md) and `references/` are the runtime files, intended for Claude, ChatGPT and Codex. Compatibility is not verified until platform tests are recorded.
-- `agents/openai.yaml` is optional interface metadata for Codex. Claude does not use it.
+- [SKILL.md](SKILL.md) and `references/` are the runtime files, intended for ChatGPT and Codex. Compatibility is not verified until platform tests are recorded.
+- `agents/openai.yaml` is optional interface metadata for Codex. It is not part of the ChatGPT upload.
 - `examples/` contains a synthetic ready case with its output, a blocked case and a targeted check for a price correction.
 - [Acceptance tests](tests/acceptance-tests.md) define behaviour and package checks, and `tests/check-package.py` runs the automatable checks.
-- [Claude setup](platforms/claude.md) and [ChatGPT and Codex setup](platforms/chatgpt.md) cover installation.
+- [ChatGPT and Codex setup](platforms/chatgpt.md) covers installation.
 - [Changelog](CHANGELOG.md) tracks revisions.
 
 ## Status
@@ -43,7 +43,7 @@ Keep the runtime folder named `seo-content-evidence` when staging it for install
 
 ## Where it fits
 
-The skill works on its own. It takes the page record from the Site Architecture Skill (`skills/site-architecture/`), or an equivalent approved page decision, and its approved dossier is the evidence input the SEO Content Brief Skill (`skills/seo-content-brief/`) asks for: `Brief handoff: Ready for B3` or `Ready for B3 as source-led`. The claim statuses are the ones the brief accepts. Structured data facts go to schema review, Business Profile facts to the Local SEO Audit Skill (`skills/local-seo-audit/`), and page-decision questions back to site architecture work. Each of those skills is under review in its own pull request. Equivalent records from your own process work in their place.
+The skill works on its own. It takes an approved page decision as its page record, and its approved dossier is the evidence input the SEO Content Brief Skill (`skills/seo-content-brief/`) asks for: `Brief handoff: Ready for B3` or `Ready for B3 as source-led`. The claim statuses are the ones the brief accepts. Structured data facts go to schema review, Business Profile facts to the Local SEO Audit Skill (`skills/local-seo-audit/`), and page-decision questions back to site architecture work. Each of those skills is under review in its own pull request. Equivalent records from your own process work in their place.
 
 ## Workflow provenance
 
