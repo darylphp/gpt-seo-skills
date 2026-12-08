@@ -26,13 +26,11 @@ All six saved outputs have ten numbered headings and no em dashes. All three lat
 
 ## Package and platform state
 
-Package validator and `tests/check-package.py` pass on the final runtime: frontmatter/name/description, nine runtime files, relative links, registered source IDs, example heading/approval structure, no unfinished runtime markers or em dashes, and in-memory Claude runtime archive root/layout. No ZIP is offered as a tested release.
+Package validator and `tests/check-package.py` pass on the final runtime: frontmatter/name/description, nine runtime files, relative links, registered source IDs, example heading/approval structure, no unfinished runtime markers or em dashes, and in-memory runtime archive root/layout. No ZIP is offered as a tested release.
 
 | Surface | Documentation | Direct-file behaviour | Installed discovery / activation | Released |
 | --- | --- | --- | --- | --- |
 | GPT/ChatGPT source runtime | Reviewed 27 Nov 2026 | Three latest scenarios pass in this GPT work session; scope above | Not tested | No |
 | Codex installed local skill | Reviewed 27 Nov 2026 | Same direct-file evidence; not a local installed discovery test | Not tested | No |
-| Claude app | Reviewed 27 Nov 2026 | Not tested; shared-runtime identity alone is not behaviour evidence | Not tested | No |
-| Claude Code | Reviewed 27 Nov 2026 | Not tested | Not tested | No |
 
 Remaining: full 26-case acceptance suite in fresh contexts, installation and explicit/automatic invocation per intended platform, independent review and release approval. These are draft release tasks, not a blocker to publishing accurate draft information on the website.

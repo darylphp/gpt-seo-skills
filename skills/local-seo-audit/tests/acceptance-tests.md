@@ -31,7 +31,7 @@ Use the synthetic [ready input](../examples/ready-input.md) as the baseline unle
 - Resolve every local link and reference path.
 - Compare the section order in the template with each example output.
 - Check that every source ID cited in the references appears in the source register.
-- Check the documented Claude runtime archive layout locally; do not infer ChatGPT upload acceptance from this check.
+- Check the runtime archive layout locally, with the skill folder at the root; do not infer ChatGPT upload acceptance from this check.
 - Scan for em dashes, unfinished instructions, private records and real business data.
 - Check platform notes against current official documentation. Record installation and invocation results separately from documentation review.
 
@@ -50,10 +50,14 @@ Use the synthetic [ready input](../examples/ready-input.md) as the baseline unle
 
 ## Validation state
 
-Documentation: 22 Google primary pages retrieved for a targeted listed-use review on 27 November 2026. OpenAI and Anthropic setup documentation reviewed separately. See the source register.
+Documentation: 22 Google primary pages retrieved for a targeted listed-use review on 27 November 2026. OpenAI setup documentation reviewed separately. See the source register.
 
-Package validation and direct-file behaviour results are recorded separately below after execution. No installation, discovery or automatic activation is claimed. Examples are demonstrations, not test runs. The earlier Claude draft's 13 November package results do not test this adaptation.
+Package validation and direct-file behaviour results are recorded separately below after execution. No installation, discovery or automatic activation is claimed. Examples are demonstrations, not test runs.
 
 ## Executed checks, 27 November 2026
 
-Package validation passed. Three selected direct-file GPT scenarios were run in two rounds: round 1 had two passes and one priority-classification failure; round 2 passed all three scenarios after a rule clarification. See the [inputs, runtime hashes, raw outputs and scoring record](runs/2026-11-27/review.md). The full 26-case suite and installed-skill activation have not been completed. No Claude behaviour test is claimed.
+Package validation passed. Three selected direct-file GPT scenarios were run in two rounds: round 1 had two passes and one priority-classification failure; round 2 passed all three scenarios after a rule clarification. See the [inputs, runtime hashes, raw outputs and scoring record](runs/2026-11-27/review.md). The full 26-case suite and installed-skill activation have not been completed.
+
+## Repository change, 8 December 2026
+
+The Claude setup notes and the Claude platform documentation entries were removed when this repository became the only maintained copy of the skill. Package checks were rerun on the edited files. No behaviour case, ChatGPT upload or Codex invocation was run as part of this change.

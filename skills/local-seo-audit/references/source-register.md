@@ -1,6 +1,6 @@
 # Source Register
 
-The rules in this skill paraphrase the Google pages below. All 22 linked pages were retrieved on 27 November 2026 for a targeted review of the listed uses, through primary-page browsing. This is a documentation review, not an account audit or a certification of every feature in every market. The earlier 13 November/October checks belong to the upstream Claude draft. Recheck the applicable passage before consequential advice; retain access failures and unresolved applicability. Routine review due 27 February 2027, earlier after a material change.
+The rules in this skill paraphrase the Google pages below. All 22 linked pages were retrieved on 27 November 2026 for a targeted review of the listed uses, through primary-page browsing. This is a documentation review, not an account audit or a certification of every feature in every market. The earlier 13 November/October checks belong to the upstream draft. Recheck the applicable passage before consequential advice; retain access failures and unresolved applicability. Routine review due 27 February 2027, earlier after a material change.
 
 | ID | Source | Used for | Check |
 | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ When a page changes, record the ID, the section, the check date, what changed an
 
 ## Adaptation review, 27 November 2026
 
-- Upstream: `darylphp/claude-seo-skills`, Local SEO Audit draft at `4e30f9102fcbfbc318bde1b9e0ffae53c4551b22`. This GPT adaptation and the companion Claude draft share the revised audit instructions and references; platform metadata, notes and test evidence can differ.
+- Upstream: an earlier companion draft of this skill, identified in the changelog. This repository is now the only maintained copy of the instructions and references.
 - Preserve genuine real-world names even when a component resembles a place or service keyword. Unsupported additions remain the issue [G01].
 - Existing action-specific authorisation is recognised. Partial approval is recorded by action; the report never authorises execution. Priorities, report statuses and recovery records are operating methods.
 - A supplied performance export does not certify current verification or access state. Supplied screenshots and exports do not become live observations [G10].
@@ -47,5 +47,3 @@ When a page changes, record the ID, the section, the check date, what changed an
 | --- | --- | --- |
 | P01 | [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) | Opened 27 Nov 2026. Plugins > Skills > Add > Upload from your computer; availability depends on eligibility/settings. Documentation does not verify this package's upload, activation or behaviour. |
 | P02 | [Build skills](https://learn.chatgpt.com/docs/build-skills) | Opened 27 Nov 2026. SKILL.md, relative resources and local discovery. No install was performed. |
-| P03 | [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) | Opened 27 Nov 2026. Folder ZIP and account/settings requirements; no install performed. |
-| P04 | [Claude Code skills](https://code.claude.com/docs/en/skills) | Retrieved 27 Nov 2026. Project/user skill folders and slash invocation; not invocation-tested. |

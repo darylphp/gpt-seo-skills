@@ -12,7 +12,7 @@ Ready means ready for human review. Existing permission is recorded by action, w
 
 - Runtime: [SKILL.md](SKILL.md) and [references](references/input-requirements.md). No runtime scripts, paid tools or service dependencies.
 - Optional Codex interface: `agents/openai.yaml`.
-- Setup: [ChatGPT/Codex](platforms/chatgpt.md) and [Claude/Claude Code](platforms/claude.md). Intended compatibility is not verified installation.
+- Setup: [ChatGPT and Codex](platforms/chatgpt.md). Intended compatibility is not verified installation.
 - Examples: labelled synthetic ready, blocked and incident cases.
 - Validation: [acceptance cases and status](tests/acceptance-tests.md), plus dated direct-file outputs when run. Package checks and model runs are not platform activation tests.
 
@@ -20,4 +20,4 @@ Keep SKILL.md and references together. Follow the live platform upload requireme
 
 ## Provenance and limits
 
-Adapted from the public Claude Local SEO Audit draft at `4e30f9102fcbfbc318bde1b9e0ffae53c4551b22`, using the Local SEO and GBP Operating Playbook v1.2. The runtime is self-contained and does not require the private project playbooks. [Source register](references/source-register.md) records primary guidance, 27 November 2026 review scope and adaptation changes. Measurement and schema work is routed to specialist workflows when needed. No client records, credentials or real business results are included.
+Built with the Local SEO and GBP Operating Playbook v1.2. This repository holds the only maintained copy; the adaptation history is in the source register. The runtime is self-contained and does not require the private project playbooks. [Source register](references/source-register.md) records primary guidance, 27 November 2026 review scope and adaptation changes. Measurement and schema work is routed to specialist workflows when needed. No client records, credentials or real business results are included.
