@@ -26,11 +26,11 @@ For a correction, such as a changed price, use targeted check mode: the skill ch
 
 ## Package layout
 
-- [SKILL.md](SKILL.md) and `references/` are the runtime files, intended for Claude, ChatGPT and Codex. Compatibility is not verified until platform tests are recorded.
-- `agents/openai.yaml` is optional interface metadata for Codex. Claude does not use it.
+- [SKILL.md](SKILL.md) and `references/` are the runtime files, intended for ChatGPT and Codex. Compatibility is not verified until platform tests are recorded.
+- `agents/openai.yaml` is optional interface metadata for Codex. It is not part of the ChatGPT upload.
 - `examples/` contains one synthetic page, picked up from the SEO Content Writing Skill's draft, followed through an editorial pass, a claims pass that returns corrections, and a recheck that clears, plus a blocked request.
 - [Acceptance tests](tests/acceptance-tests.md) define behaviour and package checks, and `tests/check-package.py` runs the automatable checks.
-- [Claude setup](platforms/claude.md) and [ChatGPT and Codex setup](platforms/chatgpt.md) cover installation.
+- [ChatGPT and Codex setup](platforms/chatgpt.md) covers installation.
 - [Changelog](CHANGELOG.md) tracks revisions.
 
 ## Status
@@ -43,7 +43,7 @@ Keep the runtime folder named `seo-content-qa` when staging it for installation.
 
 ## Where it fits
 
-The skill works on its own. It checks a draft written by the SEO Content Writing Skill (`skills/seo-content-writing/`), whose ready draft hands off with `QA handoff: Ready for C1 editorial pass`, against a brief built with the SEO Content Brief Skill (`skills/seo-content-brief/`). Its claims pass reads a dossier built with the SEO Content Evidence Skill (`skills/seo-content-evidence/`). A cleared report is the input a publishing step needs: `Publishing handoff: Ready for D1`. Structured data facts go to the Schema Markup Skill (`skills/schema-markup/`), Business Profile consistency to the Local SEO Audit Skill (`skills/local-seo-audit/`), and page-set questions to the Site Architecture Skill (`skills/site-architecture/`). Each of those skills is under review in its own pull request, and the publishing skill is not built yet. Equivalent records from your own process work in their place.
+The skill works on its own. It checks a draft written by the SEO Content Writing Skill (`skills/seo-content-writing/`), whose ready draft hands off with `QA handoff: Ready for C1 editorial pass`, against a brief built with the SEO Content Brief Skill (`skills/seo-content-brief/`). Its claims pass reads a dossier built with the SEO Content Evidence Skill (`skills/seo-content-evidence/`). A cleared report is the input a publishing step needs: `Publishing handoff: Ready for D1`. Structured data facts go to the Schema Markup Skill (`skills/schema-markup/`), Business Profile consistency to the Local SEO Audit Skill (`skills/local-seo-audit/`), and page-set questions to whoever owns the site's page plan. Each of those skills is under review in its own pull request, and the publishing skill is not built yet. Equivalent records from your own process work in their place.
 
 ## Workflow provenance
 

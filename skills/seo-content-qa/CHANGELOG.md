@@ -2,6 +2,10 @@
 
 ## v0.1.0
 
+Repository change, 8 Dec 2026:
+
+- Removed the Claude setup notes. This repository is now the only maintained copy of the skill.
+
 Unreleased first draft, 28 Nov 2026:
 
 - Added the three-pass QA workflow for one exact revision: an editorial pass with passage-level proposed edits, a claims and commercial pass that matches every claim (including titles, meta descriptions, captions, alt text and structured data) to its dossier record with seven results, and a reader value, originality and spam-policy pass with presentation checks. Passes are gated in the playbook's order, with entry points from earlier approval records, rules for reopening a gate, and independence notes.
