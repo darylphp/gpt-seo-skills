@@ -24,11 +24,11 @@ The status line says what happens next. **Ready for review: Visibility plan** an
 
 ## Package layout
 
-- [SKILL.md](SKILL.md) and `references/` are the runtime files, intended for Claude, ChatGPT and Codex. Compatibility is not verified until platform tests are recorded.
-- `agents/openai.yaml` is optional interface metadata for Codex. Claude does not use it.
+- [SKILL.md](SKILL.md) and `references/` are the runtime files, intended for ChatGPT and Codex. Compatibility is not verified until platform tests are recorded.
+- `agents/openai.yaml` is optional interface metadata for Codex. It is not part of the ChatGPT upload.
 - `examples/` contains a synthetic baseline check with its output, a blocked request, and an urgent change diagnosis.
 - [Acceptance tests](tests/acceptance-tests.md) define behaviour and package checks, and `tests/check-package.py` runs the automatable checks.
-- [Claude setup](platforms/claude.md) and [ChatGPT and Codex setup](platforms/chatgpt.md) cover installation.
+- [ChatGPT and Codex setup](platforms/chatgpt.md) covers installation.
 - [Changelog](CHANGELOG.md) tracks revisions.
 
 ## Status
@@ -41,7 +41,7 @@ Keep the runtime folder named `ai-search-visibility` when staging it for install
 
 ## Where it fits
 
-The skill works on its own, and runs when an AI search question comes up rather than at a fixed point in the content process. It hands page decisions, such as whether a fan-out page should exist, to the Site Architecture Skill (`skills/site-architecture/`), missing proof and outdated claims to the SEO Content Evidence Skill (`skills/seo-content-evidence/`), crawl, indexing and rendering defects to the Technical SEO Audit Skill (`skills/technical-seo-audit/`), structured data questions to the Schema Markup Skill (`skills/schema-markup/`), and Business Profile facts to the Local SEO Audit Skill (`skills/local-seo-audit/`). The SEO Strategy Skill (`skills/seo-strategy/`) routes AI feature questions to an AI visibility check, which this skill provides. Each of those skills is under review in its own pull request. Equivalent records from your own process work in their place.
+The skill works on its own, and runs when an AI search question comes up rather than at a fixed point in the content process. It hands page decisions, such as whether a fan-out page should exist, to whoever owns the site's page plan, missing proof and outdated claims to the SEO Content Evidence Skill (`skills/seo-content-evidence/`), crawl, indexing and rendering defects to a technical SEO audit, structured data questions to the Schema Markup Skill (`skills/schema-markup/`), and Business Profile facts to the Local SEO Audit Skill (`skills/local-seo-audit/`). An SEO strategy review can route AI feature questions here. Each of those skills is under review in its own pull request. Equivalent records from your own process work in their place.
 
 ## Workflow provenance
 

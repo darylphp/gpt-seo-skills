@@ -41,4 +41,4 @@ Microsoft announced AI Performance in Bing Webmaster Tools as a public preview o
 
 ## 5. Platforms not listed
 
-For Gemini apps, Claude or any other assistant, no entry was checked for this register. Find the platform's own documentation, record its check date, and write "No direct evidence found" where it's silent. Google-Extended covers grounding in Google's own products outside Search [G-005]. It doesn't control other companies' crawlers.
+For Gemini apps or any other assistant, no entry was checked for this register. Find the platform's own documentation, record its check date, and write "No direct evidence found" where it's silent. Google-Extended covers grounding in Google's own products outside Search [G-005]. It doesn't control other companies' crawlers.

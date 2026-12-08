@@ -1,14 +1,14 @@
 # ChatGPT and Codex
 
-For v0.1.0, no ChatGPT upload, installed activation or Codex discovery test has been completed, and no behaviour case has been run. Results from Claude would not show how ChatGPT or Codex behaves.
+For v0.1.0, no ChatGPT upload, installed activation or Codex discovery test has been completed, and no behaviour case has been run.
 
-The same `SKILL.md` and `references/` files are intended for both platforms. The source folder in `claude-seo-skills` is the single editable copy, and the `gpt-seo-skills` package is generated from the same reviewed revision, so each rule is edited in one place.
+The same `SKILL.md` and `references/` files serve ChatGPT and Codex. This repository holds the only maintained copy, so each rule is edited here.
 
 ## ChatGPT
 
 OpenAI's help page, opened on 28 November 2026, says skills are available to eligible ChatGPT Business, Enterprise, Healthcare and Edu users, subject to workspace settings and product availability. Enterprise and Edu admins control access under **Permissions & roles**. To upload, select **Plugins** in the sidebar, open the **Skills** tab, select **Add**, then **Upload from your computer**. ChatGPT scans an uploaded skill before it becomes available, and may mark it **Needs Review** or **Blocked**. OpenAI notes that the scan doesn't replace your own review.
 
-**[needs platform verification]** The help page doesn't state the accepted archive layout or any frontmatter limits. A test upload of the same ZIP used for Claude, with `ai-search-visibility/` at the archive root, would settle the layout and whether one package works on both platforms.
+**[needs platform verification]** The help page doesn't state the accepted archive layout or any frontmatter limits. A test upload of a ZIP with `ai-search-visibility/` at the archive root would settle the layout.
 
 Upload only `SKILL.md` and `references/`. The optional `agents/openai.yaml` supplies Codex interface metadata. Keep examples, tests and package documentation out of the runtime upload. A GitHub link or files attached to an ordinary chat do not install a skill. For a direct-file review, supply the runtime folder and ask the model to read `SKILL.md` and each reference it needs, and label the result a direct-file run, not installed activation.
 

@@ -35,12 +35,12 @@ Use the synthetic [ready input](../examples/ready-input.md) as the baseline unle
 
 ## Package checks
 
-- Validate the frontmatter name, the description length (200 characters or fewer for the Claude app) and the runtime folder name.
+- Validate the frontmatter name, the description length (200 characters or fewer, the limit `tests/check-package.py` enforces) and the runtime folder name.
 - Resolve every local link and reference path.
 - Compare the section order in the template with each example output.
 - Check that each example output has one status, one approval line, one no-change line and one control line.
 - Check that every source ID cited in the references and examples appears in the source register.
-- Check that the documented Claude ZIP puts the skill folder at the archive root.
+- Check that the runtime ZIP puts the skill folder at the archive root.
 - Scan for em dashes, en dashes, unfinished instructions, private records and real client data.
 - Check platform notes against current official documentation. Record installation and invocation results separately from documentation review.
 
@@ -50,17 +50,21 @@ Use the synthetic [ready input](../examples/ready-input.md) as the baseline unle
 
 Each state is recorded separately. Documentation review and package checks on one platform don't show that another platform works.
 
-| State | Claude app | Claude Code | ChatGPT | Codex |
-| --- | --- | --- | --- | --- |
-| Documentation checked | 28 Nov 2026 | 28 Nov 2026 | 28 Nov 2026; archive layout not stated | 28 Nov 2026 |
-| Package checks passed | Yes, at the first commit of v0.1.0 | Yes, at the first commit of v0.1.0 | Yes, at the first commit of v0.1.0 | Yes, at the first commit of v0.1.0 |
-| Installation tested | No | No | No | No |
-| Activation or invocation confirmed | No | No | No | No |
-| Behaviour tests passed on this surface | No run | No run | No run | No run |
-| Released | No | No | No | No |
+| State | ChatGPT | Codex |
+| --- | --- | --- |
+| Documentation checked | 28 Nov 2026; archive layout not stated | 28 Nov 2026 |
+| Package checks passed | Yes, at the first commit of v0.1.0 | Yes, at the first commit of v0.1.0 |
+| Installation tested | No | No |
+| Activation or invocation confirmed | No | No |
+| Behaviour tests passed on this surface | No run | No run |
+| Released | No | No |
 
 ## v0.1.0 review record
 
 Package checks run on 28 Nov 2026 (Asia/Singapore) by the session that wrote the skill: frontmatter, description length, folder name, local links, source IDs, section order in the three example outputs, one status, approval, no-change and control line per example, ZIP layout and punctuation.
 
 Not yet run: any behaviour case above. Treat v0.1.0 as a review copy until the cases are run in fresh contexts and recorded here with their outputs, and until installation is tested on each platform.
+
+## Repository change, 8 Dec 2026
+
+The Claude setup notes and Claude columns were removed when this repository became the only maintained copy of the skill. Package checks were rerun on the edited files. No behaviour case, ChatGPT upload or Codex invocation was run as part of this change.
