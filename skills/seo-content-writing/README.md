@@ -39,11 +39,11 @@ For voice rules, use profile mode: "Use the SEO Content Writing Skill in profile
 
 ## Package layout
 
-- [SKILL.md](SKILL.md) and `references/` are the runtime files, intended for Claude, ChatGPT and Codex. Compatibility is not verified until platform tests are recorded.
-- `agents/openai.yaml` is optional interface metadata for Codex. Claude does not use it.
+- [SKILL.md](SKILL.md) and `references/` are the runtime files, intended for ChatGPT and Codex. Compatibility is not verified until platform tests are recorded.
+- `agents/openai.yaml` is optional interface metadata for Codex. It is not part of the ChatGPT upload.
 - `examples/` contains a synthetic ready draft with its input, a blocked case and a profile with its input.
 - [Acceptance tests](tests/acceptance-tests.md) define behaviour and package checks, and `tests/check-package.py` runs the automatable checks.
-- [Claude setup](platforms/claude.md) and [ChatGPT and Codex setup](platforms/chatgpt.md) cover installation.
+- [ChatGPT and Codex setup](platforms/chatgpt.md) covers installation.
 - [Changelog](CHANGELOG.md) tracks revisions.
 
 ## Status

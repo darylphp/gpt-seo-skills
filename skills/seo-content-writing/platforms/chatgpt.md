@@ -1,6 +1,6 @@
 # ChatGPT and Codex
 
-The GPT draft starts from the writing skill in `claude-seo-skills` and includes GPT-specific corrections to claim markers, punctuation and editorial profiles. See the [acceptance tests](../tests/acceptance-tests.md) for the review record. An installed ChatGPT upload or Codex CLI invocation is still unverified for this package.
+This repository holds the only maintained copy of the writing skill, including its GPT-specific corrections to claim markers, punctuation and editorial profiles. See the [acceptance tests](../tests/acceptance-tests.md) for the review record. An installed ChatGPT upload or Codex CLI invocation is still unverified for this package.
 
 ## ChatGPT
 

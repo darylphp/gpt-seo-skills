@@ -2,9 +2,14 @@
 
 ## v0.1.0
 
+Repository change, 8 December 2026:
+
+- Removed the Claude setup notes. This repository is now the only maintained copy of the skill.
+
+
 GPT acceptance review, 8 December 2026:
 
-- Ported the specialist-review and editorial-profile fixes from Claude PR #9 and reused its writer-route fixtures.
+- Ported the specialist-review and editorial-profile fixes from `darylphp/claude-seo-skills` PR #9 and reused its writer-route fixtures.
 - Clarified how to handle a local evidence gap. Added explicit handling for the source rationale when declining location, keyword-density or facet requests.
 - Ran all 27 synthetic cases. The results include targeted reruns and a Promptfoo replay. Installed invocation remains pending.
 

@@ -41,12 +41,12 @@ Use the synthetic [ready input](../examples/ready-input.md) as the baseline for 
 
 ## Package checks
 
-- Validate the frontmatter name, the description length (200 characters or fewer for the Claude app) and the runtime folder name.
+- Validate the frontmatter name, the description length (200 characters or fewer, the limit `tests/check-package.py` enforces) and the runtime folder name.
 - Resolve every local link and reference path.
 - Compare the section order in each template with its example outputs.
 - Check that each example output has one status, one approval line and one handoff line from its mode's set.
 - Check that every source ID cited in the references, examples and tests appears in the source register.
-- Check that the documented Claude ZIP puts the skill folder at the archive root.
+- Check that the runtime ZIP puts the skill folder at the archive root.
 - Scan for em dashes, en dashes, unfinished instructions, private records and real client data.
 - Check platform notes against current official documentation. Record installation and invocation results separately from documentation review.
 
@@ -56,14 +56,14 @@ Use the synthetic [ready input](../examples/ready-input.md) as the baseline for 
 
 The original platform matrix below records the 28 November draft. See the later GPT-side review for newer results.
 
-| State | Claude app | Claude Code | ChatGPT | Codex |
-| --- | --- | --- | --- | --- |
-| Documentation checked | 28 Nov 2026 | 28 Nov 2026 | 28 Nov 2026, from search result text; the help page would not open | 28 Nov 2026, from search result text |
-| Package checks passed | Yes, at the first commit of v0.1.0 | Yes, at the first commit of v0.1.0 | Yes, at the first commit of v0.1.0 | Yes, at the first commit of v0.1.0 |
-| Installation tested | No | No | No | No |
-| Activation or invocation confirmed | No | No | No | No |
-| Behaviour tests passed on this surface | No run | No run | No run | No run |
-| Released | No | No | No | No |
+| State | ChatGPT | Codex |
+| --- | --- | --- |
+| Documentation checked | 28 Nov 2026, from search result text; the help page would not open | 28 Nov 2026, from search result text |
+| Package checks passed | Yes, at the first commit of v0.1.0 | Yes, at the first commit of v0.1.0 |
+| Installation tested | No | No |
+| Activation or invocation confirmed | No | No |
+| Behaviour tests passed on this surface | No run | No run |
+| Released | No | No |
 
 ## v0.1.0 review record
 
@@ -89,7 +89,7 @@ The other 22 cases had not been run at the time of this review. The installed Co
 
 ### GPT regression follow-up
 
-The GPT draft now checks punctuation across the full response, requires a claim marker directly after each evidence-bearing sentence, and keeps customer-only terminology out of house style until the owner decides. The Claude repository retains the original revision.
+The GPT draft now checks punctuation across the full response, requires a claim marker directly after each evidence-bearing sentence, and keeps customer-only terminology out of house style until the owner decides.
 
 On 4 December 2026, separate Codex Work agents generated six new responses from the revised runtime and synthetic fixtures. The [saved responses](gpt-direct-file-recheck.txt) were scored with Promptfoo 0.127.0 using Echo and local assertions. This replay made no model requests. T01, T02, T03, T04, T19 and T25 passed the selected assertions. The three approval and evidence cases deferred writing as expected. Manual review checked the detection, sample and price qualifications in T01, the voice note meaning in T19, and the terminology decision in T25.
 
@@ -100,7 +100,7 @@ The other 21 acceptance cases had yet to run at that stage. The Windows Promptfo
 
 ## GPT acceptance review, 8 December 2026
 
-Imported the two source fixes from Claude PR #9 at `cb446494bf5658ae542cbf5219ef9b133d945c72` for qualified review of guarantees and unsupported requests in editorial profiles. Reused its five route fixtures and staging script. The GPT script refuses to overwrite saved case directories. Before running, the T06 rubric was corrected to avoid assigning a status to an unseen claim, T10's source owner was specified in the fixture, and T21 was checked against the price list's future effective date.
+Imported the two source fixes from `darylphp/claude-seo-skills` PR #9 at `cb446494bf5658ae542cbf5219ef9b133d945c72` for qualified review of guarantees and unsupported requests in editorial profiles. Reused its five route fixtures and staging script. The GPT script refuses to overwrite saved case directories. Before running, the T06 rubric was corrected to avoid assigning a status to an unseen claim, T10's source owner was specified in the fixture, and T21 was checked against the price list's future effective date.
 
 Each of the 27 cases ran in a fresh Codex Work agent with that case's synthetic inputs and runtime files. The review used successive runtime revisions and targeted reruns for the issues below. The exact backend model ID is unavailable. Each archived response records its fixture and runtime fingerprints.
 
@@ -141,3 +141,7 @@ Each of the 27 cases ran in a fresh Codex Work agent with that case's synthetic 
 The first T10 output treated any missing claim as a full stop. The corrected runtime distinguishes a bounded gap, which can stay in an owned placeholder, from missing or unapproved evidence that prevents meaningful drafting. T05, T07 and T15 originally declined the requests but omitted part of the required Search Central rationale. The instructions now require the relevant explanation in section 6. The package check passes with the updated runtime and fixtures.
 
 The Windows Promptfoo install is outside this environment. The managed Codex CLI still stops during startup on a read-only state location. No live model run through the installed bot, installed skill invocation or release approval is recorded.
+
+## Repository change, 8 December 2026
+
+The Claude setup notes and Claude columns were removed when this repository became the only maintained copy of the skill. The runtime files did not change. Package checks were rerun, and the Promptfoo replay of the saved 8 December responses was rerun with the existing runner. No new model run, ChatGPT upload or Codex invocation was part of this change.
