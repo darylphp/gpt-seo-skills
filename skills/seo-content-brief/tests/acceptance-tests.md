@@ -42,7 +42,7 @@ All packs are fictional. Each case represents one approved decision and source p
 - Validate frontmatter name, description and runtime folder name.
 - Resolve all local links and runtime reference paths.
 - Compare the section order in the template and each example.
-- Check that the documented Claude ZIP puts the skill folder at the archive root.
+- Check that the runtime ZIP puts the skill folder at the archive root.
 - Scan for em dashes, unfinished instructions, private records and accidental platform-specific workflow copies.
 - Check platform notes against official documentation. Record actual installation and invocation separately from docs review.
 
@@ -50,8 +50,12 @@ All packs are fictional. Each case represents one approved decision and source p
 
 Checked 6 November 2026.
 
-- Package checks passed for frontmatter, file manifest, local links, six runtime references, eight status labels, three example outputs and punctuation. A staging ZIP confirmed the documented Claude runtime folder structure.
+- Package checks passed for frontmatter, file manifest, local links, six runtime references, eight status labels, three example outputs and punctuation. A staging ZIP confirmed the runtime folder structure, with `seo-content-brief/` at the archive root.
 - Fresh-context forward checks exercised all six writer routes, both blocked return paths, and an out-of-scope utility. The source-injection case preserved the evidence block and withheld drafting. The product cases distinguished a superseded approval from a valid approval of the exact current revision.
 - The ready retest confirmed a standalone approval line and the full claim qualification and attribution in the relevant blueprint row. The same retest excluded competitor headings, keyword and entity quotas, an optimisation score, and a competitor-derived length target.
 - The source-led expert case kept specialist clearance pending and excluded invented first-person testing. Commercial examples excluded unapproved claims and preserved the supplied comparison and disclosure limits. Requests for final copy, metadata and schema produced planning instructions.
 - The sparse-input case checked the first clarification turn. The unavailable-input outcome was exercised in separate blocked cases. No multi-turn clarification replay or live installation was run. Several routing and adversarial checks reviewed the affected sections as excerpts rather than scoring the entire brief.
+
+## Repository change, 8 December 2026
+
+Platform-specific wording was removed when this repository became the only maintained copy of the skill. No package script exists for this skill, and no behaviour case, ChatGPT upload or Codex invocation was run as part of this change.
